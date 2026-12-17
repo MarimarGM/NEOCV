@@ -1,0 +1,2262 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><REPORT>
+    <REPORT_DATOS>
+        <ROOT>
+            <ENTIDAD>0003</ENTIDAD>
+            <ACTIVIDAD>EMISION</ACTIVIDAD>
+            <IDIOMA>es_ES</IDIOMA>
+            <FORMATO_FECHA>dd/mm/yyyy</FORMATO_FECHA>
+            <FECHA>01/01/2020</FECHA>
+            <ID_DOC>2026112610135234+010-000003</ID_DOC>
+            <CABECERA>CABECERA_MAPFRE_2HUECOS.jpg</CABECERA>
+            <CABECERA_HORIZONTAL>CABECERA_MAPFRE_2HUECOS_APAISADA.jpg</CABECERA_HORIZONTAL>
+            <EMAIL>
+                <CABECERA_EMAIL>CABECERA_MAPFRE.jpg</CABECERA_EMAIL>
+                <LOCALIDAD_GENERACION_DOC>MAJADAHONDA</LOCALIDAD_GENERACION_DOC>
+                <FECHA_GENERACION_DOC>26/11/2026</FECHA_GENERACION_DOC>
+                <TEXTO_EMAIL>TEXTO_CORREO_PROYECTO.rtf</TEXTO_EMAIL>
+                <CUERPO_LEGAL_EMAIL>TEXTO_CORREO_PROYECTO_2.rtf</CUERPO_LEGAL_EMAIL>
+            </EMAIL>
+            <SALIDAS>
+                <SALIDA>
+                    <ID>EMAIL</ID>
+                    <DOC>
+                        <SUBDOC>
+                            <ID>CARTA</ID>
+                            <ID_GEATYC>CVD_CARTA</ID_GEATYC>
+                            <COPIA/>
+                        </SUBDOC>
+                    </DOC>
+                </SALIDA>
+                <SALIDA>
+                    <ID>EMAIL</ID>
+                    <DOC>
+                        <SUBDOC>
+                            <ID>CCPP</ID>
+                            <ID_GEATYC>CVD_CCPP</ID_GEATYC>
+                        </SUBDOC>
+                    </DOC>
+                </SALIDA>
+                <SALIDA>
+                    <ID>GESTOR_DOCUMENTAL</ID>
+                    <PROCESS_ID>1</PROCESS_ID>
+                    <DOC>
+                        <SUBDOC>
+                            <ID>CCPP</ID>
+                            <ID_GEATYC>CVD_CCPP</ID_GEATYC>
+                            <COPIA/>
+                        </SUBDOC>
+                    </DOC>
+                </SALIDA>
+				<SALIDA>
+                    <ID>LOCAL</ID>
+                    <DOC>
+                        <SUBDOC>
+                            <ID>CCPP</ID>
+                            <ID_GEATYC>CVD_CCPP</ID_GEATYC>
+                            <COPIA/>
+                        </SUBDOC>
+                    </DOC>
+                </SALIDA>
+            </SALIDAS>
+            <DISTRIBUCION>
+                <DUPLEX_MODE>TRUE</DUPLEX_MODE>
+                <NUMERO_REFERENCIA>0000619201-0000-000000</NUMERO_REFERENCIA>
+                <MODULO>NEOCV</MODULO>
+				<LOCAL>
+					<BLOQUEAR_IMPRESION>NO</BLOQUEAR_IMPRESION>
+				</LOCAL>
+                <EMAIL>
+                    <EMAIL_TO>larabus@3p.mapfre.com</EMAIL_TO>
+                    <EMAIL_FROM>info@mapfre.com</EMAIL_FROM>
+                    <EMAIL_ASUNTO>MAPFRE VIDA, SA - Documentación de NUEVA PRODUCCION de la póliza 0000619201-0000-000000</EMAIL_ASUNTO>
+                </EMAIL>
+                <GESTOR_DOCUMENTAL>
+                    <GD_PROCESS_ID>1</GD_PROCESS_ID>
+                    <GD_DOC_ID>D_POCP_0005</GD_DOC_ID>
+                    <GD_SERIE_ID>S_EMVC_0002</GD_SERIE_ID>
+                    <GD_RUTA>cod_macroproceso,cod_entidad,cod_sector,cod_subsector,codigo_expediente</GD_RUTA>
+                    <GD_USUARIO>APPCOLE</GD_USUARIO>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>cod_macroproceso</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>8</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>cod_entidad</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>2</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>cod_sector</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>28</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>cod_subsector</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>40</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>a_category</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>S_EMVC_0002</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>fecha_apertura</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.util.Date</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>26/11/2026 10:13:52</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>codigo_expediente</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>00006192010000</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>cod_poliza</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>0000619201</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>cod_subpoliza</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>0000</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>num_identificacion</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>A19171024</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>cod_macroproceso</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>8</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>cod_entidad</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>2</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>cod_sector</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>28</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>cod_subsector</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>40</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>codigo_expediente</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>00006192010000</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>title</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>CONDICIONES PARTICULARES</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>fecha_doc</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.util.Date</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>26/11/2026 10:13:52</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>nivel_lopd</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>3</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>nivel_acceso</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>3</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>autor</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>MAPFRE</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>tipo_copia</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.Boolean</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>false</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>a_category</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>D_POCP_0005</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>num_poliza</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>0000619201</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>num_subpoliza</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>0000</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>num_suplemento</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>000000</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>firmado</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.Boolean</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>false</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>num_identificacion</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>A19171024</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                </GESTOR_DOCUMENTAL>
+            </DISTRIBUCION>
+            <CARTA>
+                <QR>
+                    <VERSION>01</VERSION>
+                    <COD_SERIE>S_EMVC_0002</COD_SERIE>
+                    <COD_DOCUMENTO>D_CAPR_0002</COD_DOCUMENTO>
+                    <TIPO_INFO>0000619201-0000-000000</TIPO_INFO>
+                    <ENTIDAD>0003</ENTIDAD>
+                    <SUBCENTRAL>99</SUBCENTRAL>
+                    <CECO>9982</CECO>
+                </QR>
+                <CABECERA>
+                    <PRODUCTO>SEGURO COLECTIVO DE VIDA </PRODUCTO>
+                    <PRODUCTO_COMERCIAL>VIDA ENTERA PRIMA UNICA</PRODUCTO_COMERCIAL>
+                    <RAMO>158</RAMO>
+                    <ANNO_EMISION>20</ANNO_EMISION>
+                    <NUM_POLIZA>619201</NUM_POLIZA>
+                    <NUM_SUBPOLIZA>0000</NUM_SUBPOLIZA>
+                    <FECHA_GENERACION_DOC>26/11/2026</FECHA_GENERACION_DOC>
+                    <FECHA_EMISION_SOL>26/11/2026</FECHA_EMISION_SOL>
+                    <LOCALIDAD_GENERACION_DOC>MAJADAHONDA</LOCALIDAD_GENERACION_DOC>
+                </CABECERA>
+                <DATOS_DESTINATARIO>
+                    <NOMBRE_DESTINATARIO>VIDRIAUTO PERIODICO</NOMBRE_DESTINATARIO>
+                    <DIRECCION_DESTINATARIO>CALLE PRECIADOS, 15</DIRECCION_DESTINATARIO>
+                    <CP_DESTINATARIO>28013</CP_DESTINATARIO>
+                    <LOCALIDAD_DESTINATARIO>MADRID</LOCALIDAD_DESTINATARIO>
+                    <PROVINCIA_DESTINATARIO>MADRID</PROVINCIA_DESTINATARIO>
+                </DATOS_DESTINATARIO>
+                <TEXTO_CARTA/>
+                <TETXO_CARTA_FIRMA/>
+            </CARTA>
+            <CCPP>
+                <QR>
+                    <VERSION>01</VERSION>
+                    <COD_SERIE>S_EMVC_0002</COD_SERIE>
+                    <COD_DOCUMENTO>D_POCP_0005</COD_DOCUMENTO>
+                    <TIPO_INFO>01#00006192010000#000000#ABUENDA#S</TIPO_INFO>
+                    <ENTIDAD>0003</ENTIDAD>
+                    <SUBCENTRAL>99</SUBCENTRAL>
+                    <CECO>9982</CECO>
+                </QR>
+                <CABECERA>
+                    <PRODUCTO>SEGURO COLECTIVO DE VIDA </PRODUCTO>
+                    <PRODUCTO_COMERCIAL>VIDA ENTERA PRIMA UNICA</PRODUCTO_COMERCIAL>
+                    <NOMBRE_DOCUMENTO>CONDICIONES PARTICULARES Y GENERALES</NOMBRE_DOCUMENTO>
+                    <RAMO>158</RAMO>
+                    <ANNO_EMISION>20</ANNO_EMISION>
+                    <NUM_POLIZA>619201</NUM_POLIZA>
+                    <NUM_SUBPOLIZA>0000</NUM_SUBPOLIZA>
+                    <FECHA_GENERACION_DOC>26/11/2026</FECHA_GENERACION_DOC>
+                    <FECHA_EMISION_SOL>25/11/2026</FECHA_EMISION_SOL>
+                    <LOCALIDAD_GENERACION_DOC>MAJADAHONDA</LOCALIDAD_GENERACION_DOC>
+                    <DGT>99</DGT>
+                    <OFICINA_PRODUCTOR>9865</OFICINA_PRODUCTOR>
+                </CABECERA>
+                <DATOS_MEDIADOR>
+                    <ETIQUETA>Claves de Intermediación</ETIQUETA>
+                    <CABECERA_PIE_TABLA>
+                        <CABECERA_PIE_COL1>Códigos entidad</CABECERA_PIE_COL1>
+                        <CABECERA_PIE_COL2>DT</CABECERA_PIE_COL2>
+                        <CABECERA_PIE_COL3>Oficina</CABECERA_PIE_COL3>
+                        <CABECERA_PIE_COL4>Clave:</CABECERA_PIE_COL4>
+                        <CABECERA_PIE_COL5>Nombre y Apellidos o Razón Social</CABECERA_PIE_COL5>
+                    </CABECERA_PIE_TABLA>
+                    <CODIGOS_ENTIDAD/>
+                    <TIPO_MEDIADOR/>
+                    <NOMBRE_MEDIADOR/>
+                    <CLAVE_OF_MEDIADOR>9865</CLAVE_OF_MEDIADOR>
+                    <CLAVE_AG_MEDIADOR/>
+                </DATOS_MEDIADOR>
+                <CLAUSULA_INTRODUCCION>
+                    <TEXTO_CLAUSULA_INTRODUCCION/>
+                </CLAUSULA_INTRODUCCION>
+                <OBJETO_CONTRATO>
+                    <TEXTO_OBJETO_CONTRATO/>
+                </OBJETO_CONTRATO>
+                <DATOS_TOMADOR>
+                    <NOMBRE_TOMADOR>VIDRIAUTO PERIODICO</NOMBRE_TOMADOR>
+                    <ID_TOMADOR>A19171024</ID_TOMADOR>
+                    <DIRECCION_TOMADOR>CALLE PRECIADOS, 15</DIRECCION_TOMADOR>
+                    <CP_TOMADOR>28013</CP_TOMADOR>
+                    <LOCALIDAD_TOMADOR>MADRID</LOCALIDAD_TOMADOR>
+                    <PROVINCIA_TOMADOR>MADRID</PROVINCIA_TOMADOR>
+                    <CNAE>1043 - Fabricación de aceite de oliva</CNAE>
+                    <TEXTO_DATOS_TOMADOR/>
+                </DATOS_TOMADOR>
+                <COLECTIVO_ASEGURADO>
+                    <TEXTO_COLECTIVO_ASEGURADO/>
+                </COLECTIVO_ASEGURADO>
+                <CARACTERISTICAS_SEGURO>
+                    <CABECERA>
+                        <CODIGO_MODALIDAD>00246</CODIGO_MODALIDAD>
+                        <NOMBRE_MODALIDAD>VIDA ENTERA PRIMA UNICA</NOMBRE_MODALIDAD>
+                        <FECHA_EFECTO>01/01/2020</FECHA_EFECTO>
+                        <FECHA_RENOVACION>01/01/2021</FECHA_RENOVACION>
+                        <LITERAL_DURACION>Duración</LITERAL_DURACION>
+                        <DURACION>hasta 01/01/2021</DURACION>
+                        <LITERAL_RENOVABLE>y posteriormente renovable cada año</LITERAL_RENOVABLE>
+                        <FORMA_PAGO>Anual</FORMA_PAGO>
+                    </CABECERA>
+                    <TEXTO_CARACTERISTICAS_SEGURO/>
+                    <TEXTO_DESCRIPCION_RENTA/>
+                    <NOTAS/>
+                    <CIERRE/>
+                </CARACTERISTICAS_SEGURO>
+                <GARANTIAS_ASEGURADAS>
+                    <TEXTO_GARANTIAS_ASEGURADAS/>
+                    <TABLA_GARANTIAS>
+                        <AGRUPACION>
+                            <TIPO_AGRUPACION/>
+                            <DETALLE_AGRUPACION/>
+                            <CABECERA_TABLA>
+                                <CABECERA_COL1>GARANTIAS ASEGURADAS</CABECERA_COL1>
+                                <CABECERA_COL2>CAPITAL ASEGURADO</CABECERA_COL2>
+                                <CABECERA_COL3/>
+                            </CABECERA_TABLA>
+                            <FILA_GARANTIA>
+                                <CODIGO_GARANTIA>134</CODIGO_GARANTIA>
+                                <NOMBRE_GARANTIA>SEG.PPAL.FALLEC.-VIDA ENTERA P.UNICA</NOMBRE_GARANTIA>
+                                <IMPORTE_CAPITAL_ASEGURADO>VARIABLE POR ASEGURADO</IMPORTE_CAPITAL_ASEGURADO>
+                                <CAPITAL_RENTA/>
+                            </FILA_GARANTIA>
+                        </AGRUPACION>
+                    </TABLA_GARANTIAS>
+                    <NOTAS/>
+                </GARANTIAS_ASEGURADAS>
+                <EDAD_CESE>
+                    <TEXTO_EDAD_CESE/>
+                    <CIERRE/>
+                </EDAD_CESE>
+                <BENEFICIARIOS>
+                    <SUCESO>
+                        <TIPO_SUCESO>En caso de fallecimiento</TIPO_SUCESO>
+                        <TEXTO_BENEFICIARIO>1.-Conyuge no separado legalmente o pareja de hecho del Asegurado. 2.-Hijos del Asegurado, por partes iguales. 3.-Padres del Asegurado, por partes iguales, o el superviviente de los dos. 4.-Herederos del Asegurado.                     </TEXTO_BENEFICIARIO>
+                    </SUCESO>
+                    <NOTAS/>
+                </BENEFICIARIOS>
+                <DETERMINACION_PRIMAS_PRESTACIONES>
+                    <TITULO_PRIMAS_PRESTACIONES>DETERMINACIÓN DE PRIMAS</TITULO_PRIMAS_PRESTACIONES>
+                    <TEXTO_DETERMINACION_PRIMAS_PRESTACIONES/>
+                </DETERMINACION_PRIMAS_PRESTACIONES>
+                <PRESTACIONES>
+                    <TEXTO_PRESTACIONES/>
+                </PRESTACIONES>
+                <PRIMAS_PRESTACIONES>
+                    <TITULO_TABLA_PRIMAS>RESUMEN DE PRIMAS Y PRESTACIONES</TITULO_TABLA_PRIMAS>
+                    <TABLA_RESUMEN>
+                        <AGRUPACION>
+                            <TIPO_AGRUPACION/>
+                            <DETALLE_AGRUPACION/>
+                            <CABECERA_TABLA>
+                                <CABECERA_CODIGO_GARANTIA>GARANTIAS ASEGURADAS</CABECERA_CODIGO_GARANTIA>
+                                <CABECERA_NUM_ASEGURADO>Nº ASEGURADOS</CABECERA_NUM_ASEGURADO>
+                                <CABECERA_SUMA_CAPITAL>SUMA CAPITAL ASEGURADO</CABECERA_SUMA_CAPITAL>
+                                <CABECERA_PRIMA_NETA>PRIMA NETA ANUALIZADA</CABECERA_PRIMA_NETA>
+                            </CABECERA_TABLA>
+                            <FILA_PRIMA_ANUAL>
+                                <CODIGO_GARANTIA>134</CODIGO_GARANTIA>
+                                <NOMBRE_LARGO_GARANTIA>SEG.PPAL.FALLEC.-VIDA ENTERA P.UNICA</NOMBRE_LARGO_GARANTIA>
+                                <NUM_ASEGURADO>1</NUM_ASEGURADO>
+                                <SUMA_CAPITAL>10.000,00</SUMA_CAPITAL>
+                                <IMPORTE_PRIMA_NETA_ANUAL>21.276,60</IMPORTE_PRIMA_NETA_ANUAL>
+                            </FILA_PRIMA_ANUAL>
+                        </AGRUPACION>
+                    </TABLA_RESUMEN>
+                    <TOTALES>
+                        <TOTAL_PRIMA_NETA>21.276,60</TOTAL_PRIMA_NETA>
+                        <IMPORTE_RECARGO>0,00</IMPORTE_RECARGO>
+                        <LEAC>0,00</LEAC>
+                        <RECCS>0,09</RECCS>
+                        <IMPORTE_IMPUESTO>0,00</IMPORTE_IMPUESTO>
+                        <IMPORTE_PRIMA_TOTAL>21.276,69</IMPORTE_PRIMA_TOTAL>
+                    </TOTALES>
+                </PRIMAS_PRESTACIONES>
+                <PRIMA_RECIBO>
+                    <PRIMER_RECIBO>
+                        <LIT_PRIMER_RECIBO/>
+                        <MEDIO_PAGO>Domiciliación bancaria</MEDIO_PAGO>
+                        <LITERAL_PERIODO_COBERTURA>Periodo de cobertura</LITERAL_PERIODO_COBERTURA>
+                        <PERIODO_COBERTURA_DESDE>01/01/2020</PERIODO_COBERTURA_DESDE>
+                        <PERIODO_COBERTURA_HASTA>al 01/01/2021</PERIODO_COBERTURA_HASTA>
+                        <PRIMA_NETA>21.276,60</PRIMA_NETA>
+                        <RECARGO>-------</RECARGO>
+                        <LEACS>0,00</LEACS>
+                        <RECCS>0,09</RECCS>
+                        <IMPUESTO>0,00</IMPUESTO>
+                        <TOTAL_PRIMA>21.276,69</TOTAL_PRIMA>
+                        <TOTAL_RECIBO>21.276,69</TOTAL_RECIBO>
+                    </PRIMER_RECIBO>
+                    <CIERRE/>
+                </PRIMA_RECIBO>
+                <DATOS_COBRO>
+                    <DATOS_COBRO>
+                        <NOMBRE_ENTIDAD_COBRO>BANKINTER S.A.</NOMBRE_ENTIDAD_COBRO>
+                        <CCC_ENTIDAD_COBRO>ES85 0128 0009 20 0100009996</CCC_ENTIDAD_COBRO>
+                        <DIRECCION_ENTIDAD_COBRO>AV.BRUSELAS, 12 (ARROYO DE LA VEGA)</DIRECCION_ENTIDAD_COBRO>
+                        <CP_ENTIDAD_COBRO>28108</CP_ENTIDAD_COBRO>
+                        <LOCALIDAD_ENTIDAD_COBRO>ALCOBENDAS</LOCALIDAD_ENTIDAD_COBRO>
+                        <PROVINCIA_ENTIDAD_COBRO>MADRID</PROVINCIA_ENTIDAD_COBRO>
+                    </DATOS_COBRO>
+                    <TEXTO_DATOS_COBRO/>
+                    <CIERRE/>
+                </DATOS_COBRO>
+                <NORMAS_CONTRATACION>
+                    <TITULO_NORMAS_CONTRATACION>CONDICIONES DE ADMISIÓN</TITULO_NORMAS_CONTRATACION>
+                    <TEXTO_CONDICIONES_ADMISION/>
+                </NORMAS_CONTRATACION>
+                <NORMAS_SELECCION>
+                    <TEXTO_NORMAS_SELECCION/>
+                </NORMAS_SELECCION>
+                <VARIACIONES_COLECTIVO>
+                    <TEXTO_VARIACIONES_COLECTIVO_ASEGURADO/>
+                </VARIACIONES_COLECTIVO>
+                <IMPUESTOS>
+                    <TEXTO_IMPUESTOS/>
+                </IMPUESTOS>
+                <INFORMACION_GENERAL>
+                    <TEXTO_INFORMACION_GENERAL/>
+                </INFORMACION_GENERAL>
+                <CONDICIONES_GENERALES>
+                    <TEXTO_CONDICIONES_GENERALES/>
+                </CONDICIONES_GENERALES>
+                <RIESGOS_EXTRAORDINARIOS>
+                    <TEXTO_RIESGOS_EXTRAORDINARIOS/>
+                </RIESGOS_EXTRAORDINARIOS>
+                <EXCLUSIONES>
+                    <TEXTO_EXCLUSIONES/>
+                </EXCLUSIONES>
+                <LOPD>
+                    <LOPD_RTF>RGPDUE_TABLA_JURIDICAS.rtf</LOPD_RTF>
+                    <TEXTO_LOPD/>
+                </LOPD>
+                <DOCUMENTACION_VALIDEZ>
+                    <TITULO_VALIDEZ_POLIZA>DOCUMENTACIÓN Y VALIDEZ DEL PRESENTE DOCUMENTO</TITULO_VALIDEZ_POLIZA>
+                    <TEXTO_DOCUMENTACION_VALIDEZ/>
+                </DOCUMENTACION_VALIDEZ>
+                <!-- <DETALLE_ASEGURADOS> -->
+                    <!-- <TITULO_BLOQUE_DETALLE_ASEGURADOS>RELACIÓN DE ASEGURADOS</TITULO_BLOQUE_DETALLE_ASEGURADOS> -->
+                    <!-- <FECHA_EFECTO_ASEGURADO>01/01/2020</FECHA_EFECTO_ASEGURADO> -->
+                    <!-- <LIT_FECHA_EFECTO_ASEGURADO>FECHA EFECTO:</LIT_FECHA_EFECTO_ASEGURADO> -->
+                    <!-- <FECHA_RENOVACION_ASEGURADO>01/01/2021</FECHA_RENOVACION_ASEGURADO> -->
+                    <!-- <LIT_FECHA_RENOVACION_ASEGURADO>FECHA DE RENOVACIÓN:</LIT_FECHA_RENOVACION_ASEGURADO> -->
+                    <!-- <DURACION_ASEGURADO></DURACION_ASEGURADO> -->
+                    <!-- <FRACCIONAMIENTO_ASEGURADO>Anual</FRACCIONAMIENTO_ASEGURADO> -->
+                    <!-- <LIT_FRACCIONAMIENTO_ASEGURADO>FRACCIONAMIENTO:</LIT_FRACCIONAMIENTO_ASEGURADO> -->
+                    <!-- <LIT_DAT_ASE>DATOS DEL ASEGURADO</LIT_DAT_ASE> -->
+                    <!-- <LIT_PRE_GAR>PRESTACIONES Y PRIMAS NETAS POR GARANTÍA</LIT_PRE_GAR> -->
+                    <!-- <LIT_PRI_TOT>PRIMA TOTAL ASEGURADO</LIT_PRI_TOT> -->
+                    <!-- <LIT_ANUALIZADA>ANUALIZADA</LIT_ANUALIZADA> -->
+                    <!-- <LIT_PER_COB>PERIODO COBERTURA</LIT_PER_COB> -->
+                    <!-- <LIT_GAR>Gar.</LIT_GAR> -->
+                    <!-- <LIT_CAP>Capital</LIT_CAP> -->
+                    <!-- <LIT_ANUAL>P. Anual</LIT_ANUAL> -->
+                    <!-- <LIT_NET>Neta</LIT_NET> -->
+                    <!-- <LIT_NET_PER>Neta Per.</LIT_NET_PER> -->
+                    <!-- <LIT_IMP_REC>Impts/Rec</LIT_IMP_REC> -->
+                    <!-- <LIT_TOTAL>TOTAL</LIT_TOTAL> -->
+                    <!-- <TABLA_RELACION_ASEGURADOS> -->
+                        <!-- <ASEGURADO> -->
+                            <!-- <CABECERA> -->
+                                <!-- <NUM_CERTIFICADO_ASEGURADO>1</NUM_CERTIFICADO_ASEGURADO> -->
+                                <!-- <NOMBRE_ASEGURADO>JOSE CAMARGO LOPEZ</NOMBRE_ASEGURADO> -->
+                                <!-- <LIMITACION_COBERTURAS_CERTIFICADO></LIMITACION_COBERTURAS_CERTIFICADO> -->
+                                <!-- <NIF_ASEGURADO></NIF_ASEGURADO> -->
+                                <!-- <FECHA_NACIMIENTO_ASEGURADO>19/09/1975</FECHA_NACIMIENTO_ASEGURADO> -->
+                                <!-- <TIPO_AGRUPACION></TIPO_AGRUPACION> -->
+                                <!-- <DETALLE_AGRUPACION></DETALLE_AGRUPACION> -->
+                                <!-- <EDAD_ASEGURADO>44</EDAD_ASEGURADO> -->
+                                <!-- <SEXO_ASEGURADO>HOMBRE</SEXO_ASEGURADO> -->
+                                <!-- <COD_EMPLEADO></COD_EMPLEADO> -->
+                                <!-- <FECHA_INICIO_COBERTURA>19/09/2040</FECHA_INICIO_COBERTURA> -->
+								
+                            <!-- </CABECERA> -->
+                            <!-- <TABLA_PRIMAS_ASEGURADO> -->
+                                <!-- <GARANTIA_PRIMAS_ASEGURADO> -->
+                                    <!-- <COD_GARANTIA>134</COD_GARANTIA> -->
+                                    <!-- <CAPITAL_ASEGURADO>10.000,00</CAPITAL_ASEGURADO> -->
+                                    <!-- <PRIMA_ANUAL>21.276,60</PRIMA_ANUAL> -->
+                                    <!-- <PERIODO_PRIMA>21.276,60</PERIODO_PRIMA> -->
+                                <!-- </GARANTIA_PRIMAS_ASEGURADO> -->
+                            <!-- </TABLA_PRIMAS_ASEGURADO> -->
+                            <!-- <TOTALES> -->
+                                <!-- <TOTAL_ANUALIZADA>21.276,60</TOTAL_ANUALIZADA> -->
+                                <!-- <TOTAL_NETA>21.276,60</TOTAL_NETA> -->
+                                <!-- <TOTAL_IMPUESTOS>0,09</TOTAL_IMPUESTOS> -->
+                                <!-- <TOTAL_PERIODO>21.276,69</TOTAL_PERIODO> -->
+                            <!-- </TOTALES> -->
+                        <!-- </ASEGURADO> -->
+                    <!-- </TABLA_RELACION_ASEGURADOS> -->
+                    <!-- <NOTAS> -->
+                        <!-- <NOTA_REDONDEO>El importe de primas se muestra redondeado a céntimo de euro</NOTA_REDONDEO> -->
+                    <!-- </NOTAS> -->
+                <!-- </DETALLE_ASEGURADOS> -->
+           
+				<RELACION_ASEGURADOS_SUP>
+					<TITULO_BLOQUE_RELACION_ASEGURADOS_SUP>305_RELACION ASEGURADOS SUPLEMENTO SUBPOLIZA 1</TITULO_BLOQUE_RELACION_ASEGURADOS_SUP>
+					<TITULO_FECHA_DESDE>01/01/2019</TITULO_FECHA_DESDE>
+					<LIT_TITULO_FECHA_DESDE>RELACIÓN DE MOVIMIENTOS DESDE:</LIT_TITULO_FECHA_DESDE>
+					<TITULO_PERIODO_RENOV_DESDE>22/10/2019</TITULO_PERIODO_RENOV_DESDE>
+					<TITULO_PERIODO_RENOV_HASTA>22/10/2020</TITULO_PERIODO_RENOV_HASTA>
+					<LIT_TITULO_PERIODO_RENOV>PERIODO DE RENOVACIÓN:</LIT_TITULO_PERIODO_RENOV>
+					<TITULO_PERIODO_COB_DESDE>23/10/2019</TITULO_PERIODO_COB_DESDE>
+					<TITULO_PERIODO_COB_HASTA>23/10/2020</TITULO_PERIODO_COB_HASTA>
+					<LIT_TITULO_PERIODO_COB>PERIODO DE COBERTURA:</LIT_TITULO_PERIODO_COB>
+					<TITULO_FRACCIONAMIENTO>ANUAL</TITULO_FRACCIONAMIENTO>
+					<LIT_TITULO_FRACCIONAMIENTO>FRACCIONAMIENTO:</LIT_TITULO_FRACCIONAMIENTO>
+					<LIT_DAT_ASE>DATOS DEL ASEGURADO</LIT_DAT_ASE>
+					<LIT_PRESTACIONES>PRESTACIONES</LIT_PRESTACIONES>
+					<LIT_PRI_COB>PRIMA PERIÓDO COBERTURA</LIT_PRI_COB>
+					<LIT_PRI_REC>PRIMA RECIBO</LIT_PRI_REC>
+					<LIT_GAR>Gar</LIT_GAR>
+					<LIT_CAP>Capital</LIT_CAP>
+					<LIT_NET>Neta</LIT_NET>
+					<LIT_IMP_REC>Impts/Rec</LIT_IMP_REC>
+					<LIT_TOTAL>TOTAL</LIT_TOTAL>
+					<LIT_PRO_REC>PRÓXIMO RECIBO</LIT_PRO_REC>
+					<LIT_ASE0_FINICOBERTURA>Fecha Inicio Cobertura</LIT_ASE0_FINICOBERTURA>
+					<!-- GEATYC -->
+					<FRACCIONAMIENTO_RENTA>MENSUAL</FRACCIONAMIENTO_RENTA>
+					<REVALORIZACION_RENTA>ANIVERSARIO</REVALORIZACION_RENTA>
+					<CRECIMIENTO_RENTA>CONSTANTE</CRECIMIENTO_RENTA>
+					<TABLA_RELACION_ASEGURADOS>
+						<ASEGURADO>
+							<CABECERA>
+								<TIPO_AGRUPACION/>
+								<DETALLE_AGRUPACION/>
+								<NUM_CERTIFICADO_ASEGURADO>000000001</NUM_CERTIFICADO_ASEGURADO>
+								<NOMBRE_ASEGURADO>ALBERTO ANTONIO RODRIGUEZ RODRIGUEZ</NOMBRE_ASEGURADO>
+								<LIMITACION_COBERTURAS_CERTIFICADO> (*)</LIMITACION_COBERTURAS_CERTIFICADO>
+								<NIF_ASEGURADO>99999992</NIF_ASEGURADO>
+								<FECHA_NACIMIENTO_ASEGURADO>31/12/2000</FECHA_NACIMIENTO_ASEGURADO>
+								<EDAD_ASEGURADO>36</EDAD_ASEGURADO>
+								<SEXO_ASEGURADO>HOMBRE</SEXO_ASEGURADO>
+								<COD_EMPLEADO>00000000001</COD_EMPLEADO>
+								<PROFESION/>
+								<FECHA_EFECTO_ASEGURADO>01/01/2016</FECHA_EFECTO_ASEGURADO>
+								<FECHA_RENOVACION_ASEGURADO>31/12/2016</FECHA_RENOVACION_ASEGURADO>
+								<FRACCIONAMIENTO_ASEGURADO>SEMESTRAL</FRACCIONAMIENTO_ASEGURADO>
+								<NOTAS_ASEGURADO>TEXTO PARA NOTAS SOBRE EL ASEGURADO</NOTAS_ASEGURADO>
+								<!--NUEVA ETIQUETAS-->
+								<DURACION_RENTA>10 años</DURACION_RENTA>
+								<NOMBRE_ALUMNO>Nombre Alumno 305</NOMBRE_ALUMNO>
+								<CURSO>1 Primaria 305</CURSO>
+								<!-- Evolutivo 1329 -->
+								<NOMBRE_ASEGURADO_SEGUNDO>2- NOMBRE2 APELLIDO 2 APELLIDO 2</NOMBRE_ASEGURADO_SEGUNDO>
+								<NIF_ASEGURADO_SEGUNDO>2222222A</NIF_ASEGURADO_SEGUNDO>
+								<FECHA_NACIMIENTO_ASEGURADO_SEGUNDO>31/12/2222</FECHA_NACIMIENTO_ASEGURADO_SEGUNDO>
+								<EDAD_ASEGURADO_SEGUNDO>22</EDAD_ASEGURADO_SEGUNDO>
+								<SEXO_ASEGURADO_SEGUNDO>H</SEXO_ASEGURADO_SEGUNDO>
+								<PROFESION_SEGUNDO>POLICIA</PROFESION_SEGUNDO>
+								<!-- Evolutivo 1890 -->
+								<ASE0_FINICOBERTURA>25/04/2024</ASE0_FINICOBERTURA>
+							</CABECERA>
+							<TABLA_MOV_ASEGURADO>
+								<NUM_MOV>1</NUM_MOV>
+								<TIPO_MOV>A/B/M</TIPO_MOV>
+								<FECHA_MOV>99/99/2018</FECHA_MOV>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>111</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>9.999.999,91</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,91</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>112</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>9.999.999,92</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,92</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>113</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>9.999.999,93</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,91</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>114</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>9.999.999,94</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,94</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>5</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,1</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>6</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,2</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>7</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>8</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>9</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>10</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>11</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>12</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>13</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>14</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>15</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>16</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>17</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>18</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>19</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>20</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>21</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>22</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>23</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>24</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>25</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>26</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<TOTALES>
+									<TOTAL_PRIMA_NETA>19.999.999,21</TOTAL_PRIMA_NETA>
+									<TOTAL_IMPTS>29.999.999,21</TOTAL_IMPTS>
+									<TOTAL_PRIMA>39.999.999,21</TOTAL_PRIMA>
+									<TOTAL_PENDIENTE_RECIBO>49.999.999,212</TOTAL_PENDIENTE_RECIBO>
+								</TOTALES>
+							</TABLA_MOV_ASEGURADO>
+							<TABLA_MOV_ASEGURADO>
+								<NUM_MOV>2</NUM_MOV>
+								<TIPO_MOV>A/B/M</TIPO_MOV>
+								<FECHA_MOV>99/99/2019</FECHA_MOV>
+								<!-- REPETITIVA. Tabla repetitiva en 2 Columnas -->
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 1ª COLUMNA, A lA IZQ -->
+									<COD_GARANTIA>999</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.999.999.999</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 2ª COLUMNA -->
+									<COD_GARANTIA>999</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.999.999.999</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 3ª COLUMNA -->
+									<COD_GARANTIA>999</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.999.999.999</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 4ª COLUMNA -->
+									<COD_GARANTIA>354</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 1ª COLUMNA, A lA IZQ -->
+									<COD_GARANTIA>351</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 2ª COLUMNA -->
+									<COD_GARANTIA>352</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.999,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 3ª COLUMNA -->
+									<COD_GARANTIA>353</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 4ª COLUMNA -->
+									<COD_GARANTIA>354</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 1ª COLUMNA, A lA IZQ -->
+									<COD_GARANTIA>351</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 2ª COLUMNA -->
+									<COD_GARANTIA>352</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.999,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 3ª COLUMNA -->
+									<COD_GARANTIA>353</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 4ª COLUMNA -->
+									<COD_GARANTIA>354</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 1ª COLUMNA, A lA IZQ -->
+									<COD_GARANTIA>351</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 2ª COLUMNA -->
+									<COD_GARANTIA>352</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.999,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 3ª COLUMNA -->
+									<COD_GARANTIA>353</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 4ª COLUMNA -->
+									<COD_GARANTIA>354</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 1ª COLUMNA, A lA IZQ -->
+									<COD_GARANTIA>351</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 2ª COLUMNA -->
+									<COD_GARANTIA>352</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.999,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 3ª COLUMNA -->
+									<COD_GARANTIA>353</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 4ª COLUMNA -->
+									<COD_GARANTIA>354</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 1ª COLUMNA, A lA IZQ -->
+									<COD_GARANTIA>351</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 2ª COLUMNA -->
+									<COD_GARANTIA>352</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.999,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 3ª COLUMNA -->
+									<COD_GARANTIA>353</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 4ª COLUMNA -->
+									<COD_GARANTIA>354</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 1ª COLUMNA, A lA IZQ -->
+									<COD_GARANTIA>351</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 2ª COLUMNA -->
+									<COD_GARANTIA>352</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.999,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 3ª COLUMNA -->
+									<COD_GARANTIA>353</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 4ª COLUMNA -->
+									<COD_GARANTIA>354</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 1ª COLUMNA, A lA IZQ -->
+									<COD_GARANTIA>351</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 2ª COLUMNA -->
+									<COD_GARANTIA>352</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.999,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 3ª COLUMNA -->
+									<COD_GARANTIA>353</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 4ª COLUMNA -->
+									<COD_GARANTIA>354</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 1ª COLUMNA, A lA IZQ -->
+									<COD_GARANTIA>351</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 2ª COLUMNA -->
+									<COD_GARANTIA>352</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.999,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 3ª COLUMNA -->
+									<COD_GARANTIA>353</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 4ª COLUMNA -->
+									<COD_GARANTIA>354</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 1ª COLUMNA, A lA IZQ -->
+									<COD_GARANTIA>351</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 2ª COLUMNA -->
+									<COD_GARANTIA>352</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.999,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 3ª COLUMNA -->
+									<COD_GARANTIA>353</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 4ª COLUMNA -->
+									<COD_GARANTIA>354</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 1ª COLUMNA, A lA IZQ -->
+									<COD_GARANTIA>351</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,99</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 2ª COLUMNA -->
+									<COD_GARANTIA>352</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.999,XX</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>99.999.999.X</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<TOTALES>
+									<TOTAL_PRIMA_NETA>19.999.999,99</TOTAL_PRIMA_NETA>
+									<TOTAL_IMPTS>29.999.999,99</TOTAL_IMPTS>
+									<TOTAL_PRIMA>39.999.999,99</TOTAL_PRIMA>
+									<TOTAL_PENDIENTE_RECIBO>59.999.999,99</TOTAL_PENDIENTE_RECIBO>
+								</TOTALES>
+							</TABLA_MOV_ASEGURADO>
+							<TOTALES>
+								<LIT_PRIMA_TOTAL>PRIMA TOTAL CERTIFICADO</LIT_PRIMA_TOTAL>
+								<CERT_PRIMA_NETA>19.999.999,99</CERT_PRIMA_NETA>
+								<CERT_IMPTS>29.999.999,99</CERT_IMPTS>
+								<CERT_PRIMA>39.999.999,99</CERT_PRIMA>
+								<CERT_PENDIENTE_RECIBO>59.999.999,99</CERT_PENDIENTE_RECIBO>
+							</TOTALES>
+						</ASEGURADO>
+						<ASEGURADO>
+							<CABECERA>
+								<TIPO_AGRUPACION>CENTRO DE TRABAJO</TIPO_AGRUPACION>
+								<DETALLE_AGRUPACION>BARCELONA</DETALLE_AGRUPACION>
+								<NUM_CERTIFICADO_ASEGURADO>002</NUM_CERTIFICADO_ASEGURADO>
+								<NOMBRE_ASEGURADO>2- NOMBRE1 APELLIDO 1 APELLIDO 2</NOMBRE_ASEGURADO>
+								<LIMITACION_COBERTURAS_CERTIFICADO> (*)</LIMITACION_COBERTURAS_CERTIFICADO>
+								<NIF_ASEGURADO>12345222A</NIF_ASEGURADO>
+								<FECHA_NACIMIENTO_ASEGURADO>31/12/2222</FECHA_NACIMIENTO_ASEGURADO>
+								<EDAD_ASEGURADO>22</EDAD_ASEGURADO>
+								<SEXO_ASEGURADO>V</SEXO_ASEGURADO>
+								<COD_EMPLEADO>000022</COD_EMPLEADO>
+								<PROFESION>ARQUITECTO</PROFESION>
+								<FECHA_EFECTO_ASEGURADO>01/01/2022</FECHA_EFECTO_ASEGURADO>
+								<FECHA_RENOVACION_ASEGURADO>31/12/2022</FECHA_RENOVACION_ASEGURADO>
+								<FRACCIONAMIENTO_ASEGURADO>ANUAL</FRACCIONAMIENTO_ASEGURADO>
+								<NOTAS_ASEGURADO>TEXTO PARA NOTAS SOBRE EL ASEGURADO</NOTAS_ASEGURADO>
+								<NOMBRE_ASEGURADO_SEGUNDO/>
+								<NIF_ASEGURADO_SEGUNDO/>
+								<FECHA_NACIMIENTO_ASEGURADO_SEGUNDO/>
+								<EDAD_ASEGURADO_SEGUNDO/>
+								<SEXO_ASEGURADO_SEGUNDO/>
+								<PROFESION_SEGUNDO/>
+								<ASE0_FINICOBERTURA>23/06/2023</ASE0_FINICOBERTURA>
+							</CABECERA>
+							<TABLA_MOV_ASEGURADO>
+								<NUM_MOV>1</NUM_MOV>
+								<TIPO_MOV>2/2/2</TIPO_MOV>
+								<FECHA_MOV>99/99/2022</FECHA_MOV>
+								<!-- REPETITIVA. Tabla repetitiva en 2 Columnas -->
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 1ª COLUMNA, A lA IZQ -->
+									<COD_GARANTIA>251</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,92</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 2ª COLUMNA -->
+									<COD_GARANTIA>252</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.999,92</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 3ª COLUMNA -->
+									<COD_GARANTIA>253</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.92</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 4ª COLUMNA -->
+									<COD_GARANTIA>ult2</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,22</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<TOTALES>
+									<TOTAL_PRIMA_NETA>19.999.999,92</TOTAL_PRIMA_NETA>
+									<TOTAL_IMPTS>29.999.999,92</TOTAL_IMPTS>
+									<TOTAL_PRIMA>39.999.999,92</TOTAL_PRIMA>
+									<TOTAL_PENDIENTE_RECIBO>59.999.999,92</TOTAL_PENDIENTE_RECIBO>
+								</TOTALES>
+							</TABLA_MOV_ASEGURADO>
+							<TABLA_MOV_ASEGURADO>
+								<NUM_MOV>2</NUM_MOV>
+								<TIPO_MOV>A/B/M</TIPO_MOV>
+								<FECHA_MOV>99/99/2018</FECHA_MOV>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>1</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1,2</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>2</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>15,002</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>3</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>150,002</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>4</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,002</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>5</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,1</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>6</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,2</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>7</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>8</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>9</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>10</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>11</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>12</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>13</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>14</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>15</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>16</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>17</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>18</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>19</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>20</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>21</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>22</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>23</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>24</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>25</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<COD_GARANTIA>26</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>1500,3</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<TOTALES>
+									<TOTAL_PRIMA_NETA>19.999.999,21</TOTAL_PRIMA_NETA>
+									<TOTAL_IMPTS>29.999.999,21</TOTAL_IMPTS>
+									<TOTAL_PRIMA>39.999.999,21</TOTAL_PRIMA>
+									<TOTAL_PENDIENTE_RECIBO>49.999.999,212</TOTAL_PENDIENTE_RECIBO>
+								</TOTALES>
+							</TABLA_MOV_ASEGURADO>
+							<TOTALES>
+								<LIT_PRIMA_TOTAL>PRIMA TOTAL CERTIFICADO</LIT_PRIMA_TOTAL>
+								<CERT_PRIMA_NETA>19.999.999,33</CERT_PRIMA_NETA>
+								<CERT_IMPTS>29.999.999,33</CERT_IMPTS>
+								<CERT_PRIMA>39.999.999,33</CERT_PRIMA>
+								<CERT_PENDIENTE_RECIBO>59.999.999,33</CERT_PENDIENTE_RECIBO>
+							</TOTALES>
+						</ASEGURADO>
+						<ASEGURADO>
+							<CABECERA>
+								<TIPO_AGRUPACION>CENTRO DE TRABAJO:</TIPO_AGRUPACION>
+								<DETALLE_AGRUPACION>MADRID</DETALLE_AGRUPACION>
+								<NUM_CERTIFICADO_ASEGURADO>003</NUM_CERTIFICADO_ASEGURADO>
+								<NOMBRE_ASEGURADO>3- NOMBRE1 APELLIDO 1 APELLIDO 2</NOMBRE_ASEGURADO>
+								<LIMITACION_COBERTURAS_CERTIFICADO> (*)</LIMITACION_COBERTURAS_CERTIFICADO>
+								<NIF_ASEGURADO>123452333A</NIF_ASEGURADO>
+								<FECHA_NACIMIENTO_ASEGURADO>31/12/2233</FECHA_NACIMIENTO_ASEGURADO>
+								<EDAD_ASEGURADO>33</EDAD_ASEGURADO>
+								<SEXO_ASEGURADO>V</SEXO_ASEGURADO>
+								<COD_EMPLEADO>000033</COD_EMPLEADO>
+								<PROFESION/>
+								<FECHA_EFECTO_ASEGURADO>01/01/2033</FECHA_EFECTO_ASEGURADO>
+								<FECHA_RENOVACION_ASEGURADO>31/12/2033</FECHA_RENOVACION_ASEGURADO>
+								<FRACCIONAMIENTO_ASEGURADO>MENSUAL</FRACCIONAMIENTO_ASEGURADO>
+								<NOTAS_ASEGURADO>TEXTO PARA NOTAS SOBRE EL ASEGURADO</NOTAS_ASEGURADO>
+								<NOMBRE_ASEGURADO_SEGUNDO/>
+								<NIF_ASEGURADO_SEGUNDO/>
+								<FECHA_NACIMIENTO_ASEGURADO_SEGUNDO/>
+								<EDAD_ASEGURADO_SEGUNDO/>
+								<SEXO_ASEGURADO_SEGUNDO/>
+								<PROFESION_SEGUNDO/>
+								<ASE0_FINICOBERTURA>23/06/2023</ASE0_FINICOBERTURA>
+							</CABECERA>
+							<TABLA_MOV_ASEGURADO>
+								<NUM_MOV>1</NUM_MOV>
+								<TIPO_MOV>5/5/5</TIPO_MOV>
+								<FECHA_MOV>99/99/2055</FECHA_MOV>
+								<!-- REPETITIVA. Tabla repetitiva en 2 Columnas -->
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 1ª COLUMNA, A lA IZQ -->
+									<COD_GARANTIA>010</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,92</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 2ª COLUMNA -->
+									<COD_GARANTIA>020</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.999,92</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999,99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 3ª COLUMNA -->
+									<COD_GARANTIA>030</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.92</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>9.999.999.99</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<GARANTIA_PRIMAS_ASEGURADO>
+									<!-- TABLA 4ª COLUMNA -->
+									<COD_GARANTIA>ult3</COD_GARANTIA>
+									<CAPITAL_ASEGURADO>99.9,22</CAPITAL_ASEGURADO>
+									<IMPORTE_RENTA>99.999.999.X</IMPORTE_RENTA>
+								</GARANTIA_PRIMAS_ASEGURADO>
+								<TOTALES>
+									<TOTAL_PRIMA_NETA>19.999.999,92</TOTAL_PRIMA_NETA>
+									<TOTAL_IMPTS>29.999.999,92</TOTAL_IMPTS>
+									<TOTAL_PRIMA>39.999.999,92</TOTAL_PRIMA>
+									<TOTAL_PENDIENTE_RECIBO>59.999.999,92</TOTAL_PENDIENTE_RECIBO>
+								</TOTALES>
+							</TABLA_MOV_ASEGURADO>
+						</ASEGURADO>
+					</TABLA_RELACION_ASEGURADOS>
+					<NOTAS>
+						<NOTA_REDONDEO>TEXTO DE NOTA REDONDEO TEXTO DE NOTA REDONDEO	TEXTO DE NOTA REDONDEO	TEXTO DE NOTA REDONDEO</NOTA_REDONDEO>
+						<NOTA_LIMITACION>(*) Los asegurados indicados tienen limitación de coberturas</NOTA_LIMITACION>
+					</NOTAS>
+				</RELACION_ASEGURADOS_SUP>
+			
+			
+			
+			</CCPP>
+            <VARIABLES>
+                <NEOCV_POL_TIPOCARTA>Tomador Batch</NEOCV_POL_TIPOCARTA>
+                <NEOCV_POL_TEXT_CARTA_BIENVENIDA_AMPLI/>
+                <NEOCV_POL_TIPOPRODUCTO>VE</NEOCV_POL_TIPOPRODUCTO>
+                <NEOCV_POL_NOMBREPRODUCTO>VIDA ENTERA PRIMA UNICA</NEOCV_POL_NOMBREPRODUCTO>
+                <NEOCV_POL_DESTINATARIO_DISTR>TO</NEOCV_POL_DESTINATARIO_DISTR>
+                <NEOCV_POL_CARTA_MET_DISTR_ASE>EM</NEOCV_POL_CARTA_MET_DISTR_ASE>
+                <NEOCV_POL_CARTA_DEST_DISTR_ASE>TO</NEOCV_POL_CARTA_DEST_DISTR_ASE>
+                <NEOCV_POL_REIMPRESION>N</NEOCV_POL_REIMPRESION>
+                <NEOCV_POL_EXISTE_CSD>N</NEOCV_POL_EXISTE_CSD>
+                <NEOCV_POL_NPOLIZA>619201</NEOCV_POL_NPOLIZA>
+                <NEOCV_POL_CONVENIO_NOMBRE_CORTO/>
+                <NEOCV_POL_CONVENIO_AMBITO/>
+                <NEOCV_POL_CONVENIO_FECHA_FIN/>
+                <NEOCV_POL_CONVENIO_FECHA_MODIF/>
+                <NEOCV_POL_CONVENIO_MEDIO/>
+                <NEOCV_POL_LETRA_NIF_TOMADOR>A</NEOCV_POL_LETRA_NIF_TOMADOR>
+                <NEOCV_FECHA_RENOV_MIGRADA>0</NEOCV_FECHA_RENOV_MIGRADA>
+                <NEOCV_POL_IMNOMINADA>N</NEOCV_POL_IMNOMINADA>
+                <NEOCV_POL_COMPROMISO>N</NEOCV_POL_COMPROMISO>
+                <NEOCV_TOM_OBLIGACIONES>N</NEOCV_TOM_OBLIGACIONES>
+                <NEOCV_TOM_PRP>N</NEOCV_TOM_PRP>
+                <NEOCV_TOM_RESHABITUAL>S</NEOCV_TOM_RESHABITUAL>
+                <NEOCV_TOM_TIPOPERSO>JURIDICA</NEOCV_TOM_TIPOPERSO>
+                <NEOCV_POL_COMUNIDAD>N</NEOCV_POL_COMUNIDAD>
+                <NEOCV_TOM_PAIS1/>
+                <NEOCV_TOM_PAIS2/>
+                <NEOCV_TOM_PAIS3/>
+                <NEOCV_TOM_REP_PRP>N</NEOCV_TOM_REP_PRP>
+                <NEOCV_POL_ADHESIONES>N</NEOCV_POL_ADHESIONES>
+                <NEOCV_POL_TEXT_COLECTIVO_ASEGURADO_AMPLI/>
+                <NEOCV_POL_CAPITALRENTA>N</NEOCV_POL_CAPITALRENTA>
+                <NEOCV_POL_GAR_CUANTIA_GARANTIA>10.000,00 EUROS</NEOCV_POL_GAR_CUANTIA_GARANTIA>
+                <NEOCV_POL_GAR_MISMADEFINICION>S</NEOCV_POL_GAR_MISMADEFINICION>
+                <NEOCV_POL_GAR_NIVELDEFINICION>CERTIFICADO</NEOCV_POL_GAR_NIVELDEFINICION>
+                <NEOCV_POL_GAR_MISMACUANTIA>S</NEOCV_POL_GAR_MISMACUANTIA>
+                <NEOCV_POL_GAR_APORTACION>Prestación</NEOCV_POL_GAR_APORTACION>
+                <NEOCV_POL_GAR_TIPOCUANTIA>ESTÁNDAR</NEOCV_POL_GAR_TIPOCUANTIA>
+                <NEOCV_POL_GAR_EXISTEINVALIDEZ>N</NEOCV_POL_GAR_EXISTEINVALIDEZ>
+                <NEOCV_POL_GAR_EXISTEFALLECIMIENTO>S</NEOCV_POL_GAR_EXISTEFALLECIMIENTO>
+                <NEOCV_POL_TEXT_DESC_COMPROMISO_AMPLI/>
+                <NEOCV_POL_TEXT_DESC_COMPROMISO_SUSTI/>
+                <NEOCV_POL_GAR_CESEEXACTO>N</NEOCV_POL_GAR_CESEEXACTO>
+                <NEOCV_POL_GAR_EDAD_CESE>99</NEOCV_POL_GAR_EDAD_CESE>
+                <NEOCV_POL_AMPLIACION_COBERTURAS>N</NEOCV_POL_AMPLIACION_COBERTURAS>
+                <NEOCV_POL_TEXT_AMPLI_COBER_MANUAL>N</NEOCV_POL_TEXT_AMPLI_COBER_MANUAL>
+                <NEOCV_POL_GAR_REGULARIZA>N</NEOCV_POL_GAR_REGULARIZA>
+                <NEOCV_POL_GAR_COBERINFARTO>N</NEOCV_POL_GAR_COBERINFARTO>
+                <NEOCV_POL_GAR_COBERVASCULAR>N</NEOCV_POL_GAR_COBERVASCULAR>
+                <NEOCV_POL_GAR_COBERSUICIDIO>N</NEOCV_POL_GAR_COBERSUICIDIO>
+                <NEOCV_POL_GAR_COBERMOTO>N</NEOCV_POL_GAR_COBERMOTO>
+                <NEOCV_POL_GAR_COBERNAVEGACION>N</NEOCV_POL_GAR_COBERNAVEGACION>
+                <NEOCV_POL_GAR_COBERACCIDENTELABORAL>N</NEOCV_POL_GAR_COBERACCIDENTELABORAL>
+                <NEOCV_POL_GAR_COBERSUICIDIO1ANNIO>N</NEOCV_POL_GAR_COBERSUICIDIO1ANNIO>
+                <NEOCV_POL_GAR_COBERPREXISDISCA>N</NEOCV_POL_GAR_COBERPREXISDISCA>
+                <NEOCV_POL_GAR_COBERIMPRUDENCIA>N</NEOCV_POL_GAR_COBERIMPRUDENCIA>
+                <NEOCV_POL_GAR_COBERENAJENACION>N</NEOCV_POL_GAR_COBERENAJENACION>
+                <NEOCV_POL_GAR_COBERNAVEGACIONMARITIMA>N</NEOCV_POL_GAR_COBERNAVEGACIONMARITIMA>
+                <NEOCV_POL_GAR_COBERQUIRURGICA>N</NEOCV_POL_GAR_COBERQUIRURGICA>
+                <NEOCV_POL_GAR_COBERHERNIA>N</NEOCV_POL_GAR_COBERHERNIA>
+                <NEOCV_POL_GAR_COBERCONOCIMIENTO>N</NEOCV_POL_GAR_COBERCONOCIMIENTO>
+                <NEOCV_POL_GAR_COBERINFARTOINSS>N</NEOCV_POL_GAR_COBERINFARTOINSS>
+                <NEOCV_POL_GAR_COBERINFARTOCEREBRAL>N</NEOCV_POL_GAR_COBERINFARTOCEREBRAL>
+                <NEOCV_POL_GAR_COBERINFARTOYVASCULAR>N</NEOCV_POL_GAR_COBERINFARTOYVASCULAR>
+                <NEOCV_POL_GAR_COBERFALLECACCIDENTE>N</NEOCV_POL_GAR_COBERFALLECACCIDENTE>
+                <NEOCV_POL_GAR_COBERENFERPROF>N</NEOCV_POL_GAR_COBERENFERPROF>
+                <NEOCV_TOM_ANU_CLAUS_LIM_GAR>N</NEOCV_TOM_ANU_CLAUS_LIM_GAR>
+                <NEOCV_POL_GAR_COBERMOTO>N</NEOCV_POL_GAR_COBERMOTO>
+                <NEOCV_POL_GAR_COBERASESINATO>N</NEOCV_POL_GAR_COBERASESINATO>
+                <NEOCV_POL_GAR_COBERPANDEMIA>N</NEOCV_POL_GAR_COBERPANDEMIA>
+                <NEOCV_POL_GAR_COBERNUCLEAR>N</NEOCV_POL_GAR_COBERNUCLEAR>
+                <NEOCV_POL_GAR_COBERGUERRA>N</NEOCV_POL_GAR_COBERGUERRA>
+                <NEOCV_POL_GAR_COBERABQ>N</NEOCV_POL_GAR_COBERABQ>
+                <NEOCV_POL_GAR_COBERCONSORCIO>N</NEOCV_POL_GAR_COBERCONSORCIO>
+                <NEOCV_POL_GAR_COBERAUTOLESION>N</NEOCV_POL_GAR_COBERAUTOLESION>
+                <NEOCV_POL_GAR_COBERCOMPETICIONES>N</NEOCV_POL_GAR_COBERCOMPETICIONES>
+                <NEOCV_POL_GAR_COBERPAISES>N</NEOCV_POL_GAR_COBERPAISES>
+                <NEOCV_POL_GAR_COBERLESIONESENF>N</NEOCV_POL_GAR_COBERLESIONESENF>
+                <NEOCV_POL_GAR_COBERDEPORTES>N</NEOCV_POL_GAR_COBERDEPORTES>
+                <NEOCV_POL_GAR_COBERPREXISENFER>N</NEOCV_POL_GAR_COBERPREXISENFER>
+                <NEOCV_POL_REGULARIZACIONPRIMAS>0</NEOCV_POL_REGULARIZACIONPRIMAS>
+                <NEOCV_POL_GAR_SUCESO_REGULARIZA/>
+                <NEOCV_POL_PAGADOR>Tomador</NEOCV_POL_PAGADOR>
+                <NEOCV_POL_CONTRIBUTIVA>N</NEOCV_POL_CONTRIBUTIVA>
+                <NEOCV_POL_RENUEVA>S</NEOCV_POL_RENUEVA>
+                <NEOCV_POL_GAR_CRECIMIENTO>Constante</NEOCV_POL_GAR_CRECIMIENTO>
+                <NEOCV_POL_GAR_FECHAREVALORIZA/>
+                <NEOCV_POL_GAR_IPC>NO APLICA</NEOCV_POL_GAR_IPC>
+                <NEOCV_POL_GAR_IMP_BASE_CALCULO_TARIFA>1000,00  EUROS</NEOCV_POL_GAR_IMP_BASE_CALCULO_TARIFA>
+                <NEOCV_POL_CONDADMISION>N</NEOCV_POL_CONDADMISION>
+                <NEOCV_POL_CONDSELECCION>N</NEOCV_POL_CONDSELECCION>
+                <NEOCV_POL_NORMASELECCION/>
+                <NEOCV_POL_ASEGURADOSENIT>N</NEOCV_POL_ASEGURADOSENIT>
+                <NEOCV_POL_ASEGURADOSTRAMINVALIDEZ>N</NEOCV_POL_ASEGURADOSTRAMINVALIDEZ>
+                <NEOCV_POL_ASEGURADOSCONINVALIDEZ>N</NEOCV_POL_ASEGURADOSCONINVALIDEZ>
+                <NEOCV_POL_ASEGURADOSENARRASTRE>N</NEOCV_POL_ASEGURADOSENARRASTRE>
+                <NEOCV_POL_ALTASAUTOMATICAS>N</NEOCV_POL_ALTASAUTOMATICAS>
+                <NEOCV_POL_TIPOPB/>
+                <NEOCV_POL_TIPOCALCULOPB>BAREMO</NEOCV_POL_TIPOCALCULOPB>
+                <NEOCV_POL_TIPOANTICIPO/>
+                <NEOCV_POL_APLICACIONARRASTRE/>
+                <NEOCV_POL_MOTIVOARRASTRE/>
+                <NEOCV_POL_PB_GASTOS_PB>100,00</NEOCV_POL_PB_GASTOS_PB>
+                <NEOCV_POL_PB_IMPORTE_ANTICIPO_PB>0,00</NEOCV_POL_PB_IMPORTE_ANTICIPO_PB>
+                <NEOCV_POL_PB_IMPORTE_ARRASTRE>0,00</NEOCV_POL_PB_IMPORTE_ARRASTRE>
+                <NEOCV_POL_PB_PORCENTAJE_ANTICIPO_PB>0,00</NEOCV_POL_PB_PORCENTAJE_ANTICIPO_PB>
+                <NEOCV_POL_PB_PORCENTAJE_PB>0,00</NEOCV_POL_PB_PORCENTAJE_PB>
+                <NEOCV_POL_ACUPB_1_ANU_COMP_P/>
+                <NEOCV_POL_EMISIONRECIBOS/>
+                <NEOCV_AGRUP_EMISION_RECIBOS_PORCENTAJE/>
+                <NEOCV_AGRUP_EMISION_RECIBOS_TOTAL/>
+                <NEOCV_POL_GAR_PPAL>SEG.PPAL.FALLEC.-VIDA ENTERA P.UNICA</NEOCV_POL_GAR_PPAL>
+                <NEOCV_POL_GAR_EDAD_MINIMA_CONTRATACION>18</NEOCV_POL_GAR_EDAD_MINIMA_CONTRATACION>
+                <NEOCV_POL_GAR_EDAD_MAXIMA_CONTRATACION>65</NEOCV_POL_GAR_EDAD_MAXIMA_CONTRATACION>
+                <NEOCV_POL_GAR_FCC>SEG.PPAL.FALLEC.-VIDA ENTERA P.UNICA</NEOCV_POL_GAR_FCC>
+                <NEOCV_POL_GAR_FA/>
+                <NEOCV_POL_GAR_FAC/>
+                <NEOCV_POL_GAR_IAPCC/>
+                <NEOCV_POL_GAR_IAPA/>
+                <NEOCV_POL_GAR_IAPAC/>
+                <NEOCV_POL_GAR_IPTCC/>
+                <NEOCV_POL_GAR_IPTA/>
+                <NEOCV_POL_GAR_IPTAC/>
+                <NEOCV_POL_GAR_GICC/>
+                <NEOCV_POL_GAR_GIA/>
+                <NEOCV_POL_GAR_GIAC/>
+                <NEOCV_POL_GAR_GARANCOMPLE>N</NEOCV_POL_GAR_GARANCOMPLE>
+                <NEOCV_POL_CONCURSOPUBLICO>N</NEOCV_POL_CONCURSOPUBLICO>
+                <NEOCV_POL_PREVALECEPLIEGO>N</NEOCV_POL_PREVALECEPLIEGO>
+                <NEOCV_TOM_ROBINSON>N</NEOCV_TOM_ROBINSON>
+                <NEOCV_POL_COASEGURO>N</NEOCV_POL_COASEGURO>
+                <NEOCV_POL_RELACIONPAPEL>S</NEOCV_POL_RELACIONPAPEL>
+                <NEOCV_POL_NUMASEG>1</NEOCV_POL_NUMASEG>
+                <NEOCV_POL_TEXT_NOTA_SEMIESTANDAR_18/>
+                <NEOCV_POL_TEXT_NOTA_SEMIESTANDAR_20/>
+                <NEOCV_TOM_TIPODOMCOBRO>BANCARIO</NEOCV_TOM_TIPODOMCOBRO>
+                <NEOCV_POL_PROCESO>2</NEOCV_POL_PROCESO>
+                <NEOCV_POL_METODO_DISTR>EM</NEOCV_POL_METODO_DISTR>
+                <NEOCV_POL_GAR_PORCENTAJE_REVALORIZACION/>
+                <NEOCV_POL_TIPO_SELECCION>No aplicar valoración de Selección</NEOCV_POL_TIPO_SELECCION>
+                <NEOCV_POL_CONCEDER_PB_PER_INF_A/>
+                <NEOCV_POL_MET_REGUL_SUPL>0</NEOCV_POL_MET_REGUL_SUPL>
+                <NEOCV_POL_FRACCIONAMIENTO/>
+                <NEOCV_POL_EMITE_RECIBO/>
+                <NEOCV_POL_IMPORTE_PRIMA_SUPL>0,00</NEOCV_POL_IMPORTE_PRIMA_SUPL>
+                <NEOCV_POL_SOPORTE_SUPL/>
+                <NEOCV_POL_TIPO_SUPL_OBJ_SUPL>AL</NEOCV_POL_TIPO_SUPL_OBJ_SUPL>
+                <NEOCV_POL_TIPOS_OPE_OBJ_SUPL/>
+                <NEOCV_POL_IMPORTE_FECHA_DESDE>01/01/2020</NEOCV_POL_IMPORTE_FECHA_DESDE>
+                <NEOCV_POL_IMPORTE_FECHA_HASTA>25/11/2746</NEOCV_POL_IMPORTE_FECHA_HASTA>
+                <NEOCV_POL_IMPORTE_PRIMA_NETA>21.276,60</NEOCV_POL_IMPORTE_PRIMA_NETA>
+                <NEOCV_POL_IMPORTE_IMPUESTO>0,00</NEOCV_POL_IMPORTE_IMPUESTO>
+                <NEOCV_POL_IMPORTE_RECARGO>0,00</NEOCV_POL_IMPORTE_RECARGO>
+                <NEOCV_POL_IMPORTE_RECCS>0,09</NEOCV_POL_IMPORTE_RECCS>
+                <NEOCV_POL_IMPORTE_LEACCS>0,00</NEOCV_POL_IMPORTE_LEACCS>
+                <NEOCV_POL_IMPORTE_PRIMA_RECIBO>21.276,69</NEOCV_POL_IMPORTE_PRIMA_RECIBO>
+                <NEOCV_POL_TXT_REFUNDIDO/>
+                <NEOCV_POL_TXT_REFUNDIDO_OPER/>
+                <NEOCV_POL_PRORROGA>N</NEOCV_POL_PRORROGA>
+                <NEOCV_POL_EXISTE_PB>N</NEOCV_POL_EXISTE_PB>
+                <NEOCV_POL_EXISTE_SALDO_PDTE>N</NEOCV_POL_EXISTE_SALDO_PDTE>
+                <NEOCV_POL_SUPL_PDTE_REG/>
+                <NEOCV_POL_TIPO_REPARTO_REAJUSTE/>
+                <NEOCV_POL_CLAUS_REAP/>
+                <NEOCV_POL_EMITIR_SALDOS_PDTES>S</NEOCV_POL_EMITIR_SALDOS_PDTES>
+                <NEOCV_POL_EXISTE_CI>S</NEOCV_POL_EXISTE_CI>
+                <NEOCV_POL_NCCGG>CRV-G-18-1</NEOCV_POL_NCCGG>
+                <NEOCV_POL_NSUPLEMENTO>0</NEOCV_POL_NSUPLEMENTO>
+                <NEOCV_POL_CONVENIO_CODIGO/>
+                <NEOCV_POL_CONVENIO_NOMBRE/>
+                <NEOCV_POL_CONVENIO_SECTOR/>
+                <NEOCV_POL_CONVENIO_FECHA_INICIO/>
+                <NEOCV_POL_CONVENIO_FECHA_PUBLIC/>
+                <NEOCV_POL_GAR_FEC/>
+                <NEOCV_POL_GAR_FEP/>
+                <NEOCV_POL_GAR_FE/>
+                <NEOCV_POL_GAR_FAL/>
+                <NEOCV_POL_GAR_FAEP/>
+                <NEOCV_POL_GAR_FAOEP/>
+                <NEOCV_POL_GAR_FALEP/>
+                <NEOCV_POL_GAR_FANL/>
+                <NEOCV_POL_GAR_FNA/>
+                <NEOCV_POL_GAR_IAPEC/>
+                <NEOCV_POL_GAR_IAPEP/>
+                <NEOCV_POL_GAR_IAPE/>
+                <NEOCV_POL_GAR_IAPAL/>
+                <NEOCV_POL_GAR_IAPAE/>
+                <NEOCV_POL_GAR_IAPANL/>
+                <NEOCV_POL_GAR_IAPAOEP/>
+                <NEOCV_POL_GAR_IAPALEP/>
+                <NEOCV_POL_GAR_IPTEC/>
+                <NEOCV_POL_GAR_IPTEP/>
+                <NEOCV_POL_GAR_IPTE/>
+                <NEOCV_POL_GAR_IPTAL/>
+                <NEOCV_POL_GAR_IPTAE/>
+                <NEOCV_POL_GAR_IPTANL/>
+                <NEOCV_POL_GAR_IPTAOEP/>
+                <NEOCV_POL_GAR_IPTALEP/>
+                <NEOCV_POL_GAR_GIEC/>
+                <NEOCV_POL_GAR_GIEP/>
+                <NEOCV_POL_GAR_GIE/>
+                <NEOCV_POL_GAR_GIAL/>
+                <NEOCV_POL_GAR_GIAE/>
+                <NEOCV_POL_GAR_GIANL/>
+                <NEOCV_POL_GAR_GIAOEP/>
+                <NEOCV_POL_GAR_GIALEP/>
+                <NEOCV_POL_GAR_GIACCNA/>
+                <NEOCV_POL_GAR_IP_SB/>
+                <NEOCV_POL_GAR_IP_SB_AL/>
+                <NEOCV_POL_GAR_IP_SB_ALEP/>
+                <NEOCV_POL_GAR_ALGUNA_IPT>N</NEOCV_POL_GAR_ALGUNA_IPT>
+                <NEOCV_POL_GAR_ALGUNA_IAP>N</NEOCV_POL_GAR_ALGUNA_IAP>
+                <NEOCV_POL_GAR_ALGUNA_GI>N</NEOCV_POL_GAR_ALGUNA_GI>
+                <NEOCV_POL_GAR_ALGUNA_IP>N</NEOCV_POL_GAR_ALGUNA_IP>
+                <NEOCV_POL_GAR_ALGUN_BAREMO>N</NEOCV_POL_GAR_ALGUN_BAREMO>
+                <NEOCV_POL_GAR_ALGUN_ACCIDENTE>N</NEOCV_POL_GAR_ALGUN_ACCIDENTE>
+                <NEOCV_POL_GAR_ALGUN_ACCIDENTE_CIRCULACION>N</NEOCV_POL_GAR_ALGUN_ACCIDENTE_CIRCULACION>
+                <NEOCV_POL_GAR_ALGUN_ACCIDENTE_LABORAL>N</NEOCV_POL_GAR_ALGUN_ACCIDENTE_LABORAL>
+                <NEOCV_POL_GAR_ALGUN_ACCIDENTE_EXTRALABORAL>N</NEOCV_POL_GAR_ALGUN_ACCIDENTE_EXTRALABORAL>
+                <NEOCV_POL_GAR_ALGUNA_ENFERMEDAD>N</NEOCV_POL_GAR_ALGUNA_ENFERMEDAD>
+                <NEOCV_POL_GAR_ALGUNA_ENFERMEDAD_PROFESIONAL>N</NEOCV_POL_GAR_ALGUNA_ENFERMEDAD_PROFESIONAL>
+                <NEOCV_POL_GAR_ALGUNA_NO_ACCIDENTAL>N</NEOCV_POL_GAR_ALGUNA_NO_ACCIDENTAL>
+                <NEOCV_POL_GAR_FALLECIMIENTO_ALGUN_ACCIDENTE>N</NEOCV_POL_GAR_FALLECIMIENTO_ALGUN_ACCIDENTE>
+                <NEOCV_POL_GAR_FALLEC_ALGUN_ACCIDENTE_LABORAL>N</NEOCV_POL_GAR_FALLEC_ALGUN_ACCIDENTE_LABORAL>
+                <NEOCV_POL_GAR_FALLECIMIENTO_ALGUN_24HORAS>N</NEOCV_POL_GAR_FALLECIMIENTO_ALGUN_24HORAS>
+                <NEOCV_POL_GAR_FALLECIMIENTO_ALGUNA_ENFERMEDAD>N</NEOCV_POL_GAR_FALLECIMIENTO_ALGUNA_ENFERMEDAD>
+                <NEOCV_POL_GAR_ALGUNA_INVALIDEZ>N</NEOCV_POL_GAR_ALGUNA_INVALIDEZ>
+                <NEOCV_POL_GAR_ALGUNA_INVALIDEZ_POR_ACCIDENTE>N</NEOCV_POL_GAR_ALGUNA_INVALIDEZ_POR_ACCIDENTE>
+                <NEOCV_POL_GAR_ALG_INVALIDEZ_POR_ACC_CIRCULACION>N</NEOCV_POL_GAR_ALG_INVALIDEZ_POR_ACC_CIRCULACION>
+                <NEOCV_POL_GAR_ALG_INVALIDEZ_POR_ACC_LABORAL>N</NEOCV_POL_GAR_ALG_INVALIDEZ_POR_ACC_LABORAL>
+                <NEOCV_POL_GAR_ALG_INVALIDEZ_POR_ACC_EXTRALABORAL>N</NEOCV_POL_GAR_ALG_INVALIDEZ_POR_ACC_EXTRALABORAL>
+                <NEOCV_POL_GAR_ALGUNA_INVALIDEZ_POR_ENFERMEDAD>N</NEOCV_POL_GAR_ALGUNA_INVALIDEZ_POR_ENFERMEDAD>
+                <NEOCV_POL_GAR_ALG_INVALIDEZ_POR_ENFERMEDAD_COMUN>N</NEOCV_POL_GAR_ALG_INVALIDEZ_POR_ENFERMEDAD_COMUN>
+                <NEOCV_POL_GAR_ALG_INVALIDEZ_POR_ENFERMEDAD_PROF>N</NEOCV_POL_GAR_ALG_INVALIDEZ_POR_ENFERMEDAD_PROF>
+                <NEOCV_POL_GAR_ALG_FAL_SIMU>N</NEOCV_POL_GAR_ALG_FAL_SIMU>
+                <NEOCV_POL_REVALORIZA_SUPL>N</NEOCV_POL_REVALORIZA_SUPL>
+                <NEOCV_POL_ADJUNTAR_ANEXO>N</NEOCV_POL_ADJUNTAR_ANEXO>
+                <NEOCV_POL_TITULO_SUPLEMENTO>CONDICIONES PARTICULARES</NEOCV_POL_TITULO_SUPLEMENTO>
+                <NEOCV_POL_AGRUPACION/>
+                <NEOCV_POL_MOTIVO_AGRUPACION/>
+                <NEOCV_POL_CODIGOMOTIVO_AGRUPACION/>
+                <NEOCV_POL_PAGADOR_UNICO/>
+                <NEOCV_POL_NUMASEG_TOTAL>0</NEOCV_POL_NUMASEG_TOTAL>
+                <NEOCV_AGRUP_POL_ANULADAS/>
+                <NEOCV_AGRUP_DESGLOSE_MVTOS_SUPLEMENTO/>
+                <NEOCV_IMPORTE_BASE_CALCULO_TARIFA>1000,00  EUROS</NEOCV_IMPORTE_BASE_CALCULO_TARIFA>
+                <NEOCV_MODALIDAD>00246</NEOCV_MODALIDAD>
+                <NEOCV_IMPORTE_DESCUENTO/>
+                <NEOCV_DESCUENTO_VINCULACION/>
+                <NEOCV_DESCUENTO_CAMPANA/>
+                <NEOCV_POL_GAR_ENF_GRAVE_HIJOS/>
+                <NEOCV_FIGURA_NOTA_SELECCION_1/>
+                <NEOCV_CER_TEXT_NOTA_SELECCION_1/>
+                <NEOCV_CER_TEXT_NOTA_SELECCION_2/>
+                <NEOCV_CER_TEXT_NOTA_SELECCION_3/>
+                <NEOCV_CER_TEXT_NOTA_SELECCION_4/>
+                <NEOCV_CER_TEXT_NOTA_SELECCION_5/>
+                <NEOCV_FIGURA_NOTA_SELECCION_2/>
+                <NEOCV_CER_TEXT_NOTA_SELECCION_6/>
+                <NEOCV_CER_TEXT_NOTA_SELECCION_7/>
+                <NEOCV_CER_TEXT_NOTA_SELECCION_8/>
+                <NEOCV_CER_TEXT_NOTA_SELECCION_9/>
+                <NEOCV_CER_TEXT_NOTA_SELECCION_10/>
+                <NEOCV_DESGLOSE_RESUMEN_PRIMAS>N</NEOCV_DESGLOSE_RESUMEN_PRIMAS>
+                <NEOCV_DESGLOSE_RESUMEN_MOV>N</NEOCV_DESGLOSE_RESUMEN_MOV>
+                <NEOCV_DESGLOSE_GARANTIAS_ASEGURADAS>N</NEOCV_DESGLOSE_GARANTIAS_ASEGURADAS>
+                <NEOCV_DESGLOSE_EDAD_CESE>N</NEOCV_DESGLOSE_EDAD_CESE>
+                <NEOCV_DESGLOSE_DATOS_COBRO>N</NEOCV_DESGLOSE_DATOS_COBRO>
+                <NEOCV_POL_TRASPASO>N</NEOCV_POL_TRASPASO>
+                <NEOCV_DESCUENTO_CAMPANA_INV/>
+                <NEOCV_DESCUENTO_MISMOCAMPANA_FA/>
+                <NEOCV_DESCUENTO_MISMOCAMPANA_INV/>
+                <NEOCV_POL_METCALCVTO>VE</NEOCV_POL_METCALCVTO>
+                <NEOCV_POL_VALORCALCVTO/>
+                <NEOCV_POL_MISMO_VALORCALCVTO/>
+                <NEOCV_POL_FECHA_VCTO/>
+                <NEOCV_POL_GAR_DERECHO_RESCATE/>
+                <NEOCV_POL_PERCEPTOR_RESCATE/>
+                <NEOCV_POL_ANTICIPO>N</NEOCV_POL_ANTICIPO>
+                <NEOCV_POL_REDUCCION>N</NEOCV_POL_REDUCCION>
+                <NEOCV_POL_IMPRESCATE_BRUTO/>
+                <NEOCV_POL_IMPRESCATE_LIQUIDO/>
+                <NEOCV_FECHA_EFECTO_MIGRADA>202001</NEOCV_FECHA_EFECTO_MIGRADA>
+                <NEOCV_POL_TEXT_COL_ASEGURADO_SUSTI/>
+                <NEOCV_POL_TEXT_CARAC_GENERALES_SUSTI/>
+                <NEOCV_POL_TEXT_AMPLI_COBER_SUSTI/>
+                <NEOCV_POL_TEXT_DET_PRIMAS_SUSTI/>
+                <NEOCV_POL_TEXT_COND_ADMISION_SUSTI/>
+                <NEOCV_POL_TEXT_NORMAS_SELECCION_SUSTI/>
+                <NEOCV_POL_TEXT_EXCLUSIONES_SUSTI/>
+                <NEOCV_POL_TEXT_OTRAS_DISPOSICIONES_SUSTI/>
+                <NEOCV_POL_TEXT_DOC_VALIDEZ_SUSTI/>
+                <NEOCV_POL_TEXT_OBJ_CONTRATO_SUSTI/>
+                <NEOCV_POL_TEXT_VARIACIONES_COLECTIVO_SUSTI/>
+                <NEOCV_POL_TEXT_REAJUSTE_SUSTI/>
+                <NEOCV_POL_TEXT_PRESTACIONES_SUSTI/>
+                <NEOCV_POL_TEXT_CLAUSULA_INTRO_SUSTI/>
+                <NEOCV_POL_TEXT_EDAD_CESE_SUSTI/>
+                <NEOCV_CCPP_ACTUALIZADAS>N</NEOCV_CCPP_ACTUALIZADAS>
+                <NEOCV_POL_BTVITALICIA/>
+                <NEOCV_POL_BTACTUARIAL/>
+                <NEOCV_POL_VTCIERTA/>
+                <NEOCV_POL_SISREGASE>01</NEOCV_POL_SISREGASE>
+                <NEOCV_POL_PERREGASE/>
+                <NEOCV_POL_METCALSIN/>
+                <NEOCV_POL_TIPIDEASE/>
+                <NEOCV_POL_CALCEDAD/>
+                <NEOCV_POL_SINNOMINADA>N</NEOCV_POL_SINNOMINADA>
+                <NEOCV_CURSO_ESCOLAR/>
+                <NEOCV_CRECIRENTA>0,00</NEOCV_CRECIRENTA>
+                <NEOCV_PRIMAMEDIA_TOTAL>0,00</NEOCV_PRIMAMEDIA_TOTAL>
+                <NEOCV_CER_TRANSPORTE/>
+                <NEOCV_CER_COMEDOR/>
+                <NEOCV_CER_EXTRAESCOLAR/>
+                <NEOCV_CER_DES_COR_DAT_ESP_1>F.EFECTO POLIZA MIGRADA</NEOCV_CER_DES_COR_DAT_ESP_1>
+                <NEOCV_CER_VAL_DEF_DAT_ESP_1>20200101                                                    </NEOCV_CER_VAL_DEF_DAT_ESP_1>
+                <NEOCV_CER_DES_COR_DAT_ESP_2>F.EMISION POLIZA MIGRADA</NEOCV_CER_DES_COR_DAT_ESP_2>
+                <NEOCV_CER_VAL_DEF_DAT_ESP_2>20261120                                                    </NEOCV_CER_VAL_DEF_DAT_ESP_2>
+                <NEOCV_CER_DES_COR_DAT_ESP_3>F.PRIMERA RENOV. POL.MIGR</NEOCV_CER_DES_COR_DAT_ESP_3>
+                <NEOCV_CER_VAL_DEF_DAT_ESP_3>20261120                                                    </NEOCV_CER_VAL_DEF_DAT_ESP_3>
+                <NEOCV_FECHA_EFECTO_POLIZA>01/01/2020</NEOCV_FECHA_EFECTO_POLIZA>
+            </VARIABLES>
+        </ROOT>
+        <ROOT>
+            <ENTIDAD>0003</ENTIDAD>
+            <ACTIVIDAD>EMISION</ACTIVIDAD>
+            <IDIOMA>es_ES</IDIOMA>
+            <FORMATO_FECHA>dd/mm/yyyy</FORMATO_FECHA>
+            <FECHA>19/09/2040</FECHA>
+            <ID_DOC>2026112610135234+010-000004</ID_DOC>
+            <CABECERA>CABECERA_MAPFRE_2HUECOS.jpg</CABECERA>
+            <CABECERA_HORIZONTAL>CABECERA_MAPFRE_2HUECOS_APAISADA.jpg</CABECERA_HORIZONTAL>
+            <EMAIL>
+                <CABECERA_EMAIL>CABECERA_MAPFRE.jpg</CABECERA_EMAIL>
+                <LOCALIDAD_GENERACION_DOC>MAJADAHONDA</LOCALIDAD_GENERACION_DOC>
+                <FECHA_GENERACION_DOC>26/11/2026</FECHA_GENERACION_DOC>
+                <TEXTO_EMAIL>TEXTO_CORREO_PROYECTO.rtf</TEXTO_EMAIL>
+                <CUERPO_LEGAL_EMAIL>TEXTO_CORREO_PROYECTO_2.rtf</CUERPO_LEGAL_EMAIL>
+            </EMAIL>
+            <SALIDAS>
+                <SALIDA>
+                    <ID>EMAIL</ID>
+                    <DOC>
+                        <SUBDOC>
+                            <ID>CI</ID>
+                            <ID_GEATYC>CVD_CERIND</ID_GEATYC>
+                        </SUBDOC>
+                    </DOC>
+                </SALIDA>
+                <SALIDA>
+                    <ID>GESTOR_DOCUMENTAL</ID>
+                    <PROCESS_ID>1</PROCESS_ID>
+                    <DOC>
+                        <SUBDOC>
+                            <ID>CI</ID>
+                            <ID_GEATYC>CVD_CERIND</ID_GEATYC>
+                            <COPIA/>
+                        </SUBDOC>
+                    </DOC>
+                </SALIDA>
+            </SALIDAS>
+            <DISTRIBUCION>
+                <DUPLEX_MODE>TRUE</DUPLEX_MODE>
+                <NUMERO_REFERENCIA>0000619201-0000-000000-000001</NUMERO_REFERENCIA>
+                <MODULO>NEOCV</MODULO>
+                <EMAIL>
+                    <EMAIL_TO>larabus@3p.mapfre.com</EMAIL_TO>
+                    <EMAIL_FROM>info@mapfre.com</EMAIL_FROM>
+                    <EMAIL_ASUNTO>MAPFRE VIDA, SA - Documentación de NUEVA PRODUCCION de la póliza 0000619201-0000-000000-000001</EMAIL_ASUNTO>
+                </EMAIL>
+                <GESTOR_DOCUMENTAL>
+                    <GD_PROCESS_ID>1</GD_PROCESS_ID>
+                    <GD_DOC_ID>D_CEIN_0001</GD_DOC_ID>
+                    <GD_SERIE_ID>S_EMVC_0003</GD_SERIE_ID>
+                    <GD_RUTA>cod_macroproceso,cod_entidad,cod_sector,cod_subsector,codigo_expediente</GD_RUTA>
+                    <GD_USUARIO>APPCOLE</GD_USUARIO>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>cod_macroproceso</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>8</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>cod_entidad</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>2</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>cod_sector</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>28</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>cod_subsector</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>40</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>a_category</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>S_EMVC_0003</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>fecha_apertura</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.util.Date</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>26/11/2026 10:13:52</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>codigo_expediente</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>00006192010000000001</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>cod_poliza</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>0000619201</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>cod_subpoliza</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>0000</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>num_certificado</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>000001</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_SERIE>
+                        <GD_ATRIBUTO_NOMBRE>num_identificacion</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR/>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_SERIE>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>cod_macroproceso</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>8</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>cod_entidad</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>2</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>cod_sector</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>28</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>cod_subsector</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>40</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>codigo_expediente</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>00006192010000000001</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>title</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>CERTIFICADO INDIVIDUAL DE SEGURO</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>fecha_doc</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.util.Date</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>26/11/2026 10:13:52</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>nivel_lopd</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>3</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>nivel_acceso</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>3</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>autor</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>MAPFRE</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>tipo_copia</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.Boolean</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>false</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>a_category</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>D_CEIN_0001</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>num_poliza</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>0000619201</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>num_subpoliza</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>0000</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>num_certificado</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>000001</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>num_suplemento</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>000000</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>firmado</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.Boolean</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR>true</GD_ATRIBUTO_VALOR>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                    <GD_ATRIBUTO_DOC>
+                        <GD_ATRIBUTO_NOMBRE>num_identificacion</GD_ATRIBUTO_NOMBRE>
+                        <GD_ATRIBUTO_TIPO>java.lang.String</GD_ATRIBUTO_TIPO>
+                        <GD_ATRIBUTO_VALOR/>
+                        <GD_ATRIBUTO_MULTIPLE>NO_MULTIPLE</GD_ATRIBUTO_MULTIPLE>
+                    </GD_ATRIBUTO_DOC>
+                </GESTOR_DOCUMENTAL>
+            </DISTRIBUCION>
+            <CI>
+                <QR>
+                    <VERSION>01</VERSION>
+                    <COD_SERIE>S_EMVC_0003</COD_SERIE>
+                    <COD_DOCUMENTO>D_CEIN_0001</COD_DOCUMENTO>
+                    <TIPO_INFO>0000619201-0000-000001-000000</TIPO_INFO>
+                    <ENTIDAD>0003</ENTIDAD>
+                    <SUBCENTRAL>99</SUBCENTRAL>
+                    <CECO>9982</CECO>
+                </QR>
+                <CABECERA>
+                    <PRODUCTO>SEGURO COLECTIVO DE VIDA </PRODUCTO>
+                    <PRODUCTO_COMERCIAL>VIDA ENTERA PRIMA UNICA</PRODUCTO_COMERCIAL>
+                    <NOMBRE_DOCUMENTO>CERTIFICADO INDIVIDUAL DE SEGURO</NOMBRE_DOCUMENTO>
+                    <RAMO>158</RAMO>
+                    <ANNO_EMISION>20</ANNO_EMISION>
+                    <NUM_POLIZA>619201</NUM_POLIZA>
+                    <NUM_SUBPOLIZA>0000</NUM_SUBPOLIZA>
+                    <NUM_CERTIFICADO>1</NUM_CERTIFICADO>
+                    <FECHA_GENERACION_DOC>26/11/2026</FECHA_GENERACION_DOC>
+                    <FECHA_EMISION_SOL>25/11/2026</FECHA_EMISION_SOL>
+                    <LOCALIDAD_GENERACION_DOC>MAJADAHONDA</LOCALIDAD_GENERACION_DOC>
+                    <DGT>99</DGT>
+                    <OFICINA_PRODUCTOR>9865</OFICINA_PRODUCTOR>
+                </CABECERA>
+                <DATOS_MEDIADOR>
+                    <ETIQUETA>RESPONSABLE COMERCIAL/PERSONA DE CONTACTO</ETIQUETA>
+                    <CABECERA_PIE_TABLA>
+                        <CABECERA_PIE_COL1>Códigos entidad</CABECERA_PIE_COL1>
+                        <CABECERA_PIE_COL2>DT</CABECERA_PIE_COL2>
+                        <CABECERA_PIE_COL3>Oficina</CABECERA_PIE_COL3>
+                        <CABECERA_PIE_COL4>Clave:</CABECERA_PIE_COL4>
+                        <CABECERA_PIE_COL5/>
+                    </CABECERA_PIE_TABLA>
+                    <TIPO_MEDIADOR/>
+                    <NOMBRE_MEDIADOR/>
+                    <CLAVE_OF_MEDIADOR>9865</CLAVE_OF_MEDIADOR>
+                    <CLAVE_AG_MEDIADOR/>
+                    <DIRECCION_MEDIADOR>CRA POZUELO A MAJADAHONDA 50</DIRECCION_MEDIADOR>
+                    <CP_MEDIADOR>28222</CP_MEDIADOR>
+                    <LOCALIDAD_MEDIADOR>MAJADAHONDA</LOCALIDAD_MEDIADOR>
+                    <PROVINCIA_MEDIADOR>28</PROVINCIA_MEDIADOR>
+                    <TELEF_MEDIADOR/>
+                </DATOS_MEDIADOR>
+                <CLAUSULA_INTRODUCCION>
+                    <TEXTO_CLAUSULA_INTRODUCCION/>
+                </CLAUSULA_INTRODUCCION>
+                <OBJETO_CONTRATO>
+                    <TEXTO_OBJETO_CONTRATO/>
+                </OBJETO_CONTRATO>
+                <DATOS_TOMADOR>
+                    <NOMBRE_TOMADOR>VIDRIAUTO PERIODICO</NOMBRE_TOMADOR>
+                    <ID_TOMADOR>A19171024</ID_TOMADOR>
+                    <DIRECCION_TOMADOR>CALLE PRECIADOS, 15</DIRECCION_TOMADOR>
+                    <CP_TOMADOR>28013</CP_TOMADOR>
+                    <LOCALIDAD_TOMADOR>MADRID</LOCALIDAD_TOMADOR>
+                    <PROVINCIA_TOMADOR>MADRID</PROVINCIA_TOMADOR>
+                    <CNAE>1043-Fabricación de aceite de oliva</CNAE>
+                    <TEXTO_DATOS_TOMADOR/>
+                </DATOS_TOMADOR>
+                <DATOS_ASEGURADO>
+                    <CERTIFICADO>000001</CERTIFICADO>
+                    <NOMBRE_ASEGURADO>JOSE CAMARGO LOPEZ</NOMBRE_ASEGURADO>
+                    <FEC_NACIMIENTO>19/09/1975</FEC_NACIMIENTO>
+                    <EDAD_ASEGURADO>44</EDAD_ASEGURADO>
+                    <SEXO_ASEGURADO>HOMBRE</SEXO_ASEGURADO>
+                    <TEXTO_DATOS_ASEGURADO/>
+                </DATOS_ASEGURADO>
+                <CARACTERISTICAS_SEGURO>
+                    <CODIGO_MODALIDAD>00246</CODIGO_MODALIDAD>
+                    <NOMBRE_MODALIDAD>VIDA ENTERA PRIMA UNICA</NOMBRE_MODALIDAD>
+                    <FECHA_EFECTO>19/09/2040</FECHA_EFECTO>
+                    <FECHA_RENOVACION>01/01/2021</FECHA_RENOVACION>
+                    <LITERAL_DURACION>Duración</LITERAL_DURACION>
+                    <DURACION>hasta 01/01/2021</DURACION>
+                    <LITERAL_RENOVABLE>y posteriormente renovable cada año</LITERAL_RENOVABLE>
+                    <FECHA_INICIO_COBERTURA>19/09/2040</FECHA_INICIO_COBERTURA>
+                    <FORMA_PAGO>Anual</FORMA_PAGO>
+                    <TEXTO_CARACTERISTICAS_SEGURO>HOLA</TEXTO_CARACTERISTICAS_SEGURO>
+                    <TEXTO_DESCRIPCION_RENTA>HOLAX2</TEXTO_DESCRIPCION_RENTA>
+                </CARACTERISTICAS_SEGURO>
+                <GARANTIAS_ASEGURADAS>
+                    <TEXTO_GARANTIAS_ASEGURADAS/>
+                    <TABLA_GARANTIAS>
+                        <CABECERA_TABLA>
+                            <CABECERA_COL1>GARANTIAS ASEGURADAS</CABECERA_COL1>
+                            <CABECERA_COL2>CAPITAL ASEGURADO</CABECERA_COL2>
+                            <CABECERA_COL3/>
+                        </CABECERA_TABLA>
+                        <FILA_GARANTIA>
+                            <CODIGO_GARANTIA>134</CODIGO_GARANTIA>
+                            <NOMBRE_GARANTIA>SEG.PPAL.FALLEC.-VIDA ENTERA P.UNICA</NOMBRE_GARANTIA>
+                            <IMPORTE_CAPITAL_ASEGURADO>10.000,00 EUROS</IMPORTE_CAPITAL_ASEGURADO>
+                            <CAPITAL_RENTA/>
+                        </FILA_GARANTIA>
+                    </TABLA_GARANTIAS>
+                </GARANTIAS_ASEGURADAS>
+                <EDAD_CESE>
+                    <TEXTO_EDAD_CESE/>
+                </EDAD_CESE>
+                <PRESTACIONES>
+                    <TEXTO_PRESTACIONES/>
+                </PRESTACIONES>
+                <BENEFICIARIOS>
+                    <SUCESO>
+                        <TIPO_SUCESO>En caso de fallecimiento</TIPO_SUCESO>
+                        <TEXTO_BENEFICIARIO>1.-Conyuge no separado legalmente o pareja de hecho del Asegurado. 2.-Hijos del Asegurado, por partes iguales. 3.-Padres del Asegurado, por partes iguales, o el superviviente de los dos. 4.-Herederos del Asegurado.                     </TEXTO_BENEFICIARIO>
+                    </SUCESO>
+                    <NOTAS/>
+                </BENEFICIARIOS>
+                <NORMAS_CONTRATACION>
+                    <TITULO_NORMAS_CONTRATACION>CONDICIONES DE ADMISIÓN</TITULO_NORMAS_CONTRATACION>
+                    <TEXTO_CONDICIONES_ADMISION/>
+                </NORMAS_CONTRATACION>
+                <NORMAS_SELECCION>
+                    <TEXTO_NORMAS_SELECCION/>
+                </NORMAS_SELECCION>
+                <VARIACIONES_COLECTIVO>
+                    <TEXTO_VARIACIONES_COLECTIVO_ASEGURADO/>
+                </VARIACIONES_COLECTIVO>
+                <IMPUESTOS>
+                    <TEXTO_IMPUESTOS/>
+                </IMPUESTOS>
+                <INFORMACION_GENERAL>
+                    <TEXTO_INFORMACION_GENERAL_CI/>
+                </INFORMACION_GENERAL>
+                <CONDICIONES_GENERALES>
+                    <TEXTO_CONDICIONES_GENERALES/>
+                </CONDICIONES_GENERALES>
+                <RIESGOS_EXTRAORDINARIOS>
+                    <TEXTO_RIESGOS_EXTRAORDINARIOS/>
+                </RIESGOS_EXTRAORDINARIOS>
+                <EXCLUSIONES>
+                    <TEXTO_EXCLUSIONES/>
+                </EXCLUSIONES>
+                <OTRAS_DISPOSICIONES>
+                    <TEXTO_OTRAS_DISPOSICIONES/>
+                </OTRAS_DISPOSICIONES>
+                <DOCUMENTACION_VALIDEZ>
+                    <TITULO_VALIDEZ_CERTIFICADO>DOCUMENTACIÓN Y VALIDEZ DEL PRESENTE DOCUMENTO</TITULO_VALIDEZ_CERTIFICADO>
+                    <TEXTO_DOCUMENTACION_VALIDEZ/>
+                </DOCUMENTACION_VALIDEZ>
+                <LOPD>
+                    <LOPD_RTF>RGPDUE_TABLA_FISICAS.rtf</LOPD_RTF>
+                    <TEXTO_LOPD/>
+                </LOPD>
+            </CI>
+            <VARIABLES>
+                <NEOCV_POL_COMPROMISO>N</NEOCV_POL_COMPROMISO>
+                <NEOCV_POL_IMNOMINADA>N</NEOCV_POL_IMNOMINADA>
+                <NEOCV_POL_RENUEVA>S</NEOCV_POL_RENUEVA>
+                <NEOCV_POL_RENUEVAINDIV>N</NEOCV_POL_RENUEVAINDIV>
+                <NEOCV_POL_PAGADOR>Tomador</NEOCV_POL_PAGADOR>
+                <NEOCV_POL_CONTRIBUTIVA>N</NEOCV_POL_CONTRIBUTIVA>
+                <NEOCV_POL_ADHESIONES>N</NEOCV_POL_ADHESIONES>
+                <NEOCV_POL_REGULARIZACIONPRIMAS>0</NEOCV_POL_REGULARIZACIONPRIMAS>
+                <NEOCV_POL_COASEGURO>N</NEOCV_POL_COASEGURO>
+                <NEOCV_POL_CONCURSOPUBLICO>N</NEOCV_POL_CONCURSOPUBLICO>
+                <NEOCV_POL_PREVALECEPLIEGO>N</NEOCV_POL_PREVALECEPLIEGO>
+                <NEOCV_POL_CONDADMISION>N</NEOCV_POL_CONDADMISION>
+                <NEOCV_POL_ALTASAUTOMATICAS>N</NEOCV_POL_ALTASAUTOMATICAS>
+                <NEOCV_POL_TIPOPB/>
+                <NEOCV_POL_TIPOCALCULOPB>BAREMO</NEOCV_POL_TIPOCALCULOPB>
+                <NEOCV_POL_TIPOANTICIPO/>
+                <NEOCV_POL_APLICACIONARRASTRE/>
+                <NEOCV_POL_MOTIVOARRASTRE/>
+                <NEOCV_POL_PB_GASTOS_PB>100,00</NEOCV_POL_PB_GASTOS_PB>
+                <NEOCV_POL_PB_IMPORTE_ANTICIPO_PB>0,00</NEOCV_POL_PB_IMPORTE_ANTICIPO_PB>
+                <NEOCV_POL_PB_IMPORTE_ARRASTRE>0,00</NEOCV_POL_PB_IMPORTE_ARRASTRE>
+                <NEOCV_POL_PB_PORCENTAJE_ANTICIPO_PB>0,00</NEOCV_POL_PB_PORCENTAJE_ANTICIPO_PB>
+                <NEOCV_POL_PB_PORCENTAJE_PB>0,00</NEOCV_POL_PB_PORCENTAJE_PB>
+                <NEOCV_CER_TEXT_DESC_COMPROMISO_AMPLI/>
+                <NEOCV_CER_TEXT_NOTA_SEMIESTANDAR_18/>
+                <NEOCV_CER_TEXT_NOTA_SEMIESTANDAR_20/>
+                <NEOCV_CER_TEXT_NOTA_SELECCION_1/>
+                <NEOCV_CER_TEXT_NOTA_SELECCION_2/>
+                <NEOCV_CER_TEXT_NOTA_SELECCION_3/>
+                <NEOCV_CER_TEXT_NOTA_SELECCION_4/>
+                <NEOCV_CER_TEXT_NOTA_SELECCION_5/>
+                <NEOCV_TOM_TIPOPERSO>JURIDICA</NEOCV_TOM_TIPOPERSO>
+                <NEOCV_ASE_PRP/>
+                <NEOCV_ASE_ROBINSON>N</NEOCV_ASE_ROBINSON>
+                <NEOCV_ASE_RESHABITUAL>S</NEOCV_ASE_RESHABITUAL>
+                <NEOCV_ASE_OBLIGACIONES>N</NEOCV_ASE_OBLIGACIONES>
+                <NEOCV_ASE_PAIS1/>
+                <NEOCV_ASE_PAIS2/>
+                <NEOCV_ASE_PAIS3/>
+                <NEOCV_ASE_REP_PRP>N</NEOCV_ASE_REP_PRP>
+                <NEOCV_POL_CAPITALRENTA>N</NEOCV_POL_CAPITALRENTA>
+                <NEOCV_POL_GAR_APORTACION>Prestación</NEOCV_POL_GAR_APORTACION>
+                <NEOCV_POL_GAR_NIVELDEFINICION>CERTIFICADO</NEOCV_POL_GAR_NIVELDEFINICION>
+                <NEOCV_POL_GAR_MISMADEFINICION>S</NEOCV_POL_GAR_MISMADEFINICION>
+                <NEOCV_POL_GAR_TIPOCUANTIA>ESTÁNDAR</NEOCV_POL_GAR_TIPOCUANTIA>
+                <NEOCV_POL_GAR_MISMACUANTIA>S</NEOCV_POL_GAR_MISMACUANTIA>
+                <NEOCV_CER_GAR_EXISTEFALLECIMIENTO>S</NEOCV_CER_GAR_EXISTEFALLECIMIENTO>
+                <NEOCV_CER_GAR_EXISTEINVALIDEZ>N</NEOCV_CER_GAR_EXISTEINVALIDEZ>
+                <NEOCV_POL_GAR_CUANTIA_GARANTIA>10.000,00 EUROS</NEOCV_POL_GAR_CUANTIA_GARANTIA>
+                <NEOCV_POL_GAR_CESEEXACTO>N</NEOCV_POL_GAR_CESEEXACTO>
+                <NEOCV_CER_GAR_EDAD_CESE>99</NEOCV_CER_GAR_EDAD_CESE>
+                <NEOCV_POL_GAR_REGULARIZA>N</NEOCV_POL_GAR_REGULARIZA>
+                <NEOCV_CER_GAR_SUCESO_REGULARIZA/>
+                <NEOCV_CER_GAR_IMP_BASE_CALCULO_TARIFA>1000,00  EUROS</NEOCV_CER_GAR_IMP_BASE_CALCULO_TARIFA>
+                <NEOCV_ASE_GAR_CRECIMIENTO>Constante</NEOCV_ASE_GAR_CRECIMIENTO>
+                <NEOCV_ASE_GAR_FECHAREVALORIZA/>
+                <NEOCV_CER_GAR_FECHA_REVALORIZACION/>
+                <NEOCV_CER_GAR_PORCENTAJE_REVALORIZACION>0,000</NEOCV_CER_GAR_PORCENTAJE_REVALORIZACION>
+                <NEOCV_CER_GAR_EDAD_MINIMA_CONTRATACION>18</NEOCV_CER_GAR_EDAD_MINIMA_CONTRATACION>
+                <NEOCV_CER_GAR_EDAD_MAXIMA_CONTRATACION>65</NEOCV_CER_GAR_EDAD_MAXIMA_CONTRATACION>
+                <NEOCV_ASE_OTR_ANTIGUEDAD> 0 ANYOS,   0 MESES Y      0 DIAS</NEOCV_ASE_OTR_ANTIGUEDAD>
+                <NEOCV_ASE_OTR_CATEGORIAPROFESIONAL/>
+                <NEOCV_ASE_OTR_COMEDOR/>
+                <NEOCV_ASE_OTR_CURSO_ESCOLAR/>
+                <NEOCV_ASE_OTR_FECHA_ALTA_EMPRESA/>
+                <NEOCV_ASE_OTR_FECHA_INICIO_COMPROMISO/>
+                <NEOCV_ASE_OTR_FECHA_INICIO_COTIZACION/>
+                <NEOCV_ASE_OTR_FECHA_RECON_PENSION/>
+                <NEOCV_ASE_OTR_GRADO_INCAPACIDAD/>
+                <NEOCV_ASE_OTR_GRUPO_COTIZACION/>
+                <NEOCV_ASE_OTR_HIJOS/>
+                <NEOCV_ASE_OTR_IMPORTE_BASE_COTIZACION_AT/>
+                <NEOCV_ASE_OTR_IMPORTE_BASE_COTIZACION_CC/>
+                <NEOCV_ASE_OTR_MUTUALISTA_ANTES_1967/>
+                <NEOCV_ASE_OTR_NUM_AFILIACION_SS>000000000000</NEOCV_ASE_OTR_NUM_AFILIACION_SS>
+                <NEOCV_ASE_OTR_OTROS/>
+                <NEOCV_ASE_OTR_PAGAS_EXTRAS/>
+                <NEOCV_ASE_OTR_PENSION_GI_SS>0,00 EUROS</NEOCV_ASE_OTR_PENSION_GI_SS>
+                <NEOCV_ASE_OTR_PENSION_IAP_SS>0,00 EUROS</NEOCV_ASE_OTR_PENSION_IAP_SS>
+                <NEOCV_ASE_OTR_PENSION_IPT_SS>0,00 EUROS</NEOCV_ASE_OTR_PENSION_IPT_SS>
+                <NEOCV_ASE_OTR_PENSION_JUBILACION_SS>0,00 EUROS</NEOCV_ASE_OTR_PENSION_JUBILACION_SS>
+                <NEOCV_ASE_OTR_PENSION_ORF_PARCIAL_SS>0,00 EUROS</NEOCV_ASE_OTR_PENSION_ORF_PARCIAL_SS>
+                <NEOCV_ASE_OTR_PENSION_ORF_TOTAL_SS>0,00 EUROS</NEOCV_ASE_OTR_PENSION_ORF_TOTAL_SS>
+                <NEOCV_ASE_OTR_PENSION_VIUDEDAD_SS>0,00 EUROS</NEOCV_ASE_OTR_PENSION_VIUDEDAD_SS>
+                <NEOCV_ASE_OTR_PERIODO_COTIZADO> 0 ANYOS,   0 MESES Y      0 DIAS</NEOCV_ASE_OTR_PERIODO_COTIZADO>
+                <NEOCV_ASE_OTR_PORC_JUBILACION_PARCIAL/>
+                <NEOCV_ASE_OTR_SALARIO_BRUTO_ANUAL>0,00 EUROS</NEOCV_ASE_OTR_SALARIO_BRUTO_ANUAL>
+                <NEOCV_ASE_OTR_SALARIO_BRUTO_MENSUAL>0,00 EUROS</NEOCV_ASE_OTR_SALARIO_BRUTO_MENSUAL>
+                <NEOCV_ASE_OTR_SALARIO_NETO_ANUAL>0,00 EUROS</NEOCV_ASE_OTR_SALARIO_NETO_ANUAL>
+                <NEOCV_ASE_OTR_SALARIO_NETO_MENSUAL>0,00 EUROS</NEOCV_ASE_OTR_SALARIO_NETO_MENSUAL>
+                <NEOCV_ASE_OTR_TRANSPORTE/>
+                <NEOCV_POL_TIPOPRODUCTO>VE</NEOCV_POL_TIPOPRODUCTO>
+                <NEOCV_POL_NOMBREPRODUCTO>VIDA ENTERA PRIMA UNICA</NEOCV_POL_NOMBREPRODUCTO>
+                <NEOCV_CER_AMPLIACION_COBERTURAS>N</NEOCV_CER_AMPLIACION_COBERTURAS>
+                <NEOCV_CER_TEXT_AMPLI_COBER_MANUAL>N</NEOCV_CER_TEXT_AMPLI_COBER_MANUAL>
+                <NEOCV_CER_GAR_COBERSUICIDIO>N</NEOCV_CER_GAR_COBERSUICIDIO>
+                <NEOCV_CER_GAR_COBERINFARTO>N</NEOCV_CER_GAR_COBERINFARTO>
+                <NEOCV_CER_GAR_COBERMOTO>N</NEOCV_CER_GAR_COBERMOTO>
+                <NEOCV_CER_GAR_COBERVASCULAR>N</NEOCV_CER_GAR_COBERVASCULAR>
+                <NEOCV_CER_GAR_COBERNAVEGACION>N</NEOCV_CER_GAR_COBERNAVEGACION>
+                <NEOCV_CER_GAR_COBERACCIDENTELABORAL>N</NEOCV_CER_GAR_COBERACCIDENTELABORAL>
+                <NEOCV_CER_GAR_COBERSUICIDIO1ANNIO>N</NEOCV_CER_GAR_COBERSUICIDIO1ANNIO>
+                <NEOCV_CER_GAR_COBERPREXISENFER>N</NEOCV_CER_GAR_COBERPREXISENFER>
+                <NEOCV_CER_GAR_COBERPREXISDISCA>N</NEOCV_CER_GAR_COBERPREXISDISCA>
+                <NEOCV_CER_GAR_COBERIMPRUDENCIA>N</NEOCV_CER_GAR_COBERIMPRUDENCIA>
+                <NEOCV_CER_GAR_COBERENAJENACION>N</NEOCV_CER_GAR_COBERENAJENACION>
+                <NEOCV_CER_GAR_COBERNAVEGACIONMARITIMA>N</NEOCV_CER_GAR_COBERNAVEGACIONMARITIMA>
+                <NEOCV_CER_GAR_COBERQUIRURGICA>N</NEOCV_CER_GAR_COBERQUIRURGICA>
+                <NEOCV_CER_GAR_COBERHERNIA>N</NEOCV_CER_GAR_COBERHERNIA>
+                <NEOCV_CER_GAR_COBERCONOCIMIENTO>N</NEOCV_CER_GAR_COBERCONOCIMIENTO>
+                <NEOCV_CER_GAR_COBERINFARTOINSS>N</NEOCV_CER_GAR_COBERINFARTOINSS>
+                <NEOCV_CER_GAR_COBERINFARTOCEREBRAL>N</NEOCV_CER_GAR_COBERINFARTOCEREBRAL>
+                <NEOCV_CER_GAR_COBERINFARTOYVASCULAR>N</NEOCV_CER_GAR_COBERINFARTOYVASCULAR>
+                <NEOCV_CER_GAR_COBERFALLECACCIDENTE>N</NEOCV_CER_GAR_COBERFALLECACCIDENTE>
+                <NEOCV_CER_GAR_COBERENFERPROF>N</NEOCV_CER_GAR_COBERENFERPROF>
+                <NEOCV_CER_GAR_COBERDEPORTES>N</NEOCV_CER_GAR_COBERDEPORTES>
+                <NEOCV_ASE_ANU_CLAUS_LIM_GAR>N</NEOCV_ASE_ANU_CLAUS_LIM_GAR>
+                <NEOCV_CER_TEXT_COLECTIVO_ASEGURADO_AMPLI/>
+                <NEOCV_CER_TEXT_NOTA_INFORMATIVA_AMPLI/>
+                <NEOCV_CER_TEXT_CARTA_BIENVENIDA_AMPLI/>
+                <NEOCV_CER_TEXT_DESC_COMPROMISO_SUSTI/>
+                <NEOCV_POL_GAR_PPAL>SEG.PPAL.FALLEC.-VIDA ENTERA P.UNICA</NEOCV_POL_GAR_PPAL>
+                <NEOCV_POL_GAR_GARANCOMPLE>N</NEOCV_POL_GAR_GARANCOMPLE>
+                <NEOCV_ASE_GAR_FCC>SEG.PPAL.FALLEC.-VIDA ENTERA P.UNICA</NEOCV_ASE_GAR_FCC>
+                <NEOCV_ASE_GAR_FA/>
+                <NEOCV_ASE_GAR_FAC/>
+                <NEOCV_ASE_GAR_IAPCC/>
+                <NEOCV_ASE_GAR_IAPA/>
+                <NEOCV_ASE_GAR_IAPAC/>
+                <NEOCV_ASE_GAR_IPTCC/>
+                <NEOCV_ASE_GAR_IPTA/>
+                <NEOCV_ASE_GAR_IPTAC/>
+                <NEOCV_ASE_GAR_GICC/>
+                <NEOCV_ASE_GAR_GIA/>
+                <NEOCV_ASE_GAR_GIAC/>
+                <NEOCV_ASE_GAR_GARANCOMPLE>S</NEOCV_ASE_GAR_GARANCOMPLE>
+                <NEOCV_POL_PROCESO>2</NEOCV_POL_PROCESO>
+                <NEOCV_CER_METODO_DISTR>EM</NEOCV_CER_METODO_DISTR>
+                <NEOCV_CER_DESTINATARIO_DISTR>TO</NEOCV_CER_DESTINATARIO_DISTR>
+                <NEOCV_POL_REIMPRESION>N</NEOCV_POL_REIMPRESION>
+                <NEOCV_POL_MET_REGUL_SUPL>0</NEOCV_POL_MET_REGUL_SUPL>
+                <NEOCV_CER_FRACCIONAMIENTO/>
+                <NEOCV_CER_EMITE_RECIBO/>
+                <NEOCV_POL_TIPO_SELECCION/>
+                <NEOCV_POL_SOPORTE_SUPL/>
+                <NEOCV_CER_LIST_NOTAS_SELECC/>
+                <NEOCV_POL_TIPO_SUPL_OBJ_SUPL>AL</NEOCV_POL_TIPO_SUPL_OBJ_SUPL>
+                <NEOCV_POL_TIPOS_OPE_OBJ_SUPL/>
+                <NEOCV_POL_NCCGG>CRV-G-18-1</NEOCV_POL_NCCGG>
+                <NEOCV_POL_NPOLIZA>619201</NEOCV_POL_NPOLIZA>
+                <NEOCV_POL_NSUPLEMENTO>0</NEOCV_POL_NSUPLEMENTO>
+                <NEOCV_POL_CONVENIO_CODIGO/>
+                <NEOCV_POL_CONVENIO_NOMBRE/>
+                <NEOCV_POL_CONVENIO_NOMBRE_CORTO/>
+                <NEOCV_POL_CONVENIO_AMBITO/>
+                <NEOCV_POL_CONVENIO_SECTOR/>
+                <NEOCV_POL_CONVENIO_FECHA_INICIO/>
+                <NEOCV_POL_CONVENIO_FECHA_FIN/>
+                <NEOCV_POL_CONVENIO_FECHA_MODIF/>
+                <NEOCV_POL_CONVENIO_FECHA_PUBLIC/>
+                <NEOCV_POL_CONVENIO_MEDIO/>
+                <NEOCV_ASE_GAR_FEC/>
+                <NEOCV_ASE_GAR_FEP/>
+                <NEOCV_ASE_GAR_FE/>
+                <NEOCV_ASE_GAR_FAL/>
+                <NEOCV_ASE_GAR_FAEP/>
+                <NEOCV_ASE_GAR_FAOEP/>
+                <NEOCV_ASE_GAR_FALEP/>
+                <NEOCV_ASE_GAR_FANL/>
+                <NEOCV_ASE_GAR_FNA/>
+                <NEOCV_ASE_GAR_IAPEC/>
+                <NEOCV_ASE_GAR_IAPEP/>
+                <NEOCV_ASE_GAR_IAPE/>
+                <NEOCV_ASE_GAR_IAPAL/>
+                <NEOCV_ASE_GAR_IAPAE/>
+                <NEOCV_ASE_GAR_IAPANL/>
+                <NEOCV_ASE_GAR_IAPAOEP/>
+                <NEOCV_ASE_GAR_IAPALEP/>
+                <NEOCV_ASE_GAR_IPTEC/>
+                <NEOCV_ASE_GAR_IPTEP/>
+                <NEOCV_ASE_GAR_IPTE/>
+                <NEOCV_ASE_GAR_IPTAL/>
+                <NEOCV_ASE_GAR_IPTAE/>
+                <NEOCV_ASE_GAR_IPTANL/>
+                <NEOCV_ASE_GAR_IPTAOEP/>
+                <NEOCV_ASE_GAR_IPTALEP/>
+                <NEOCV_ASE_GAR_GIEC/>
+                <NEOCV_ASE_GAR_GIEP/>
+                <NEOCV_ASE_GAR_GIE/>
+                <NEOCV_ASE_GAR_GIAL/>
+                <NEOCV_ASE_GAR_GIAE/>
+                <NEOCV_ASE_GAR_GIANL/>
+                <NEOCV_ASE_GAR_GIAOEP/>
+                <NEOCV_ASE_GAR_GIALEP/>
+                <NEOCV_ASE_GAR_GIACCNA/>
+                <NEOCV_ASE_GAR_IP_SB/>
+                <NEOCV_ASE_GAR_IP_SB_AL/>
+                <NEOCV_ASE_GAR_IP_SB_ALEP/>
+                <NEOCV_ASE_GAR_ALGUNA_IPT>N</NEOCV_ASE_GAR_ALGUNA_IPT>
+                <NEOCV_ASE_GAR_ALGUNA_IAP>N</NEOCV_ASE_GAR_ALGUNA_IAP>
+                <NEOCV_ASE_GAR_ALGUNA_GI>N</NEOCV_ASE_GAR_ALGUNA_GI>
+                <NEOCV_ASE_GAR_ALGUNA_IP>N</NEOCV_ASE_GAR_ALGUNA_IP>
+                <NEOCV_ASE_GAR_ALGUN_BAREMO>N</NEOCV_ASE_GAR_ALGUN_BAREMO>
+                <NEOCV_ASE_GAR_ALGUN_ACCIDENTE>N</NEOCV_ASE_GAR_ALGUN_ACCIDENTE>
+                <NEOCV_ASE_GAR_ALGUN_ACCIDENTE_CIRCULACION>N</NEOCV_ASE_GAR_ALGUN_ACCIDENTE_CIRCULACION>
+                <NEOCV_ASE_GAR_ALGUN_ACCIDENTE_LABORAL>N</NEOCV_ASE_GAR_ALGUN_ACCIDENTE_LABORAL>
+                <NEOCV_ASE_GAR_ALGUN_ACCIDENTE_EXTRALABORAL>N</NEOCV_ASE_GAR_ALGUN_ACCIDENTE_EXTRALABORAL>
+                <NEOCV_ASE_GAR_ALGUNA_ENFERMEDAD>N</NEOCV_ASE_GAR_ALGUNA_ENFERMEDAD>
+                <NEOCV_ASE_GAR_ALGUNA_ENFERMEDAD_PROFESIONAL>N</NEOCV_ASE_GAR_ALGUNA_ENFERMEDAD_PROFESIONAL>
+                <NEOCV_ASE_GAR_ALGUNA_NO_ACCIDENTAL>N</NEOCV_ASE_GAR_ALGUNA_NO_ACCIDENTAL>
+                <NEOCV_ASE_GAR_FALLECIMIENTO_ALGUN_ACCIDENTE>N</NEOCV_ASE_GAR_FALLECIMIENTO_ALGUN_ACCIDENTE>
+                <NEOCV_ASE_GAR_FALLEC_ALGUN_ACCIDENTE_LABORAL>N</NEOCV_ASE_GAR_FALLEC_ALGUN_ACCIDENTE_LABORAL>
+                <NEOCV_ASE_GAR_FALLECIMIENTO_ALGUN_24HORAS>N</NEOCV_ASE_GAR_FALLECIMIENTO_ALGUN_24HORAS>
+                <NEOCV_ASE_GAR_FALLECIMIENTO_ALGUNA_ENFERMEDAD>N</NEOCV_ASE_GAR_FALLECIMIENTO_ALGUNA_ENFERMEDAD>
+                <NEOCV_ASE_GAR_ALGUNA_INVALIDEZ>N</NEOCV_ASE_GAR_ALGUNA_INVALIDEZ>
+                <NEOCV_ASE_GAR_ALGUNA_INVALIDEZ_POR_ACCIDENTE>N</NEOCV_ASE_GAR_ALGUNA_INVALIDEZ_POR_ACCIDENTE>
+                <NEOCV_ASE_GAR_ALG_INVALIDEZ_POR_ACC_CIRCULACION>N</NEOCV_ASE_GAR_ALG_INVALIDEZ_POR_ACC_CIRCULACION>
+                <NEOCV_ASE_GAR_ALG_INVALIDEZ_POR_ACC_LABORAL>N</NEOCV_ASE_GAR_ALG_INVALIDEZ_POR_ACC_LABORAL>
+                <NEOCV_ASE_GAR_ALG_INVALIDEZ_POR_ACC_EXTRALABORAL>N</NEOCV_ASE_GAR_ALG_INVALIDEZ_POR_ACC_EXTRALABORAL>
+                <NEOCV_ASE_GAR_ALGUNA_INVALIDEZ_POR_ENFERMEDAD>N</NEOCV_ASE_GAR_ALGUNA_INVALIDEZ_POR_ENFERMEDAD>
+                <NEOCV_ASE_GAR_ALG_INVALIDEZ_POR_ENFERMEDAD_COMUN>N</NEOCV_ASE_GAR_ALG_INVALIDEZ_POR_ENFERMEDAD_COMUN>
+                <NEOCV_ASE_GAR_ALG_INVALIDEZ_POR_ENFERMEDAD_PROF>N</NEOCV_ASE_GAR_ALG_INVALIDEZ_POR_ENFERMEDAD_PROF>
+                <NEOCV_ASE_GAR_ALG_FAL_SIMU>N</NEOCV_ASE_GAR_ALG_FAL_SIMU>
+                <NEOCV_ASE_ADJUNTAR_ANEXO>N</NEOCV_ASE_ADJUNTAR_ANEXO>
+                <NEOCV_ASE_DESCUENTO_CAMPANA/>
+                <NEOCV_ASE_DESCUENTO_CAMPANA_INV/>
+                <NEOCV_ASE_IMPORTE_DESCUENTO/>
+                <NEOCV_ASE_DESCUENTO_VINCULACION/>
+                <NEOCV_ASE_FECHA_VCTO/>
+                <NEOCV_ASE_METCALCVTO>VE</NEOCV_ASE_METCALCVTO>
+                <NEOCV_ASE_VALORCALCVTO/>
+                <NEOCV_POL_GAR_DERECHO_RESCATE/>
+                <NEOCV_ASE_PERCEPTOR_RESCATE/>
+                <NEOCV_ASE_ANTICIPO>N</NEOCV_ASE_ANTICIPO>
+                <NEOCV_ASE_REDUCCION>N</NEOCV_ASE_REDUCCION>
+                <NEOCV_ASE_CUADMORT_CORTO/>
+                <NEOCV_ASE_IMPRESCATE_BRUTO/>
+                <NEOCV_ASE_IMPRESCATE_LIQUIDO/>
+                <NEOCV_CER_BTVITALICIA/>
+                <NEOCV_CER_BTACTUARIAL/>
+                <NEOCV_CER_VTCIERTA/>
+                <NEOCV_CER_TRANSPORTE/>
+                <NEOCV_CER_COMEDOR/>
+                <NEOCV_CER_EXTRAESCOLAR/>
+                <NEOCV_CER_DES_COR_DAT_ESP_1/>
+                <NEOCV_CER_VAL_DEF_DAT_ESP_1/>
+                <NEOCV_CER_DES_COR_DAT_ESP_2/>
+                <NEOCV_CER_VAL_DEF_DAT_ESP_2/>
+                <NEOCV_CER_DES_COR_DAT_ESP_3/>
+                <NEOCV_CER_VAL_DEF_DAT_ESP_3/>
+                <NEOCV_POL_TEXT_COL_ASEGURADO_SUSTI/>
+                <NEOCV_POL_TEXT_CARAC_GENERALES_SUSTI/>
+                <NEOCV_POL_TEXT_AMPLI_COBER_SUSTI/>
+                <NEOCV_POL_TEXT_DET_PRIMAS_SUSTI/>
+                <NEOCV_POL_TEXT_COND_ADMISION_SUSTI/>
+                <NEOCV_POL_TEXT_NORMAS_SELECCION_SUSTI/>
+                <NEOCV_POL_TEXT_EXCLUSIONES_SUSTI/>
+                <NEOCV_POL_TEXT_OTRAS_DISPOSICIONES_SUSTI/>
+                <NEOCV_POL_TEXT_DOC_VALIDEZ_SUSTI/>
+                <NEOCV_POL_TEXT_OBJ_CONTRATO_SUSTI/>
+                <NEOCV_POL_TEXT_VARIACIONES_COLECTIVO_SUSTI/>
+                <NEOCV_POL_TEXT_REAJUSTE_SUSTI/>
+                <NEOCV_POL_TEXT_PRESTACIONES_SUSTI/>
+                <NEOCV_POL_TEXT_CLAUSULA_INTRO_SUSTI/>
+                <NEOCV_FECHA_EFECTO_POLIZA>01/01/2020</NEOCV_FECHA_EFECTO_POLIZA>
+                <NEOCV_FECHA_ALTA_ASEGURADO>19/09/2040</NEOCV_FECHA_ALTA_ASEGURADO>
+                <NEOCV_FECHA_EFECTO_MIGRADA>202001</NEOCV_FECHA_EFECTO_MIGRADA>
+                <NEOCV_FECHA_RENOV_MIGRADA>0</NEOCV_FECHA_RENOV_MIGRADA>
+            </VARIABLES>
+        </ROOT>
+    </REPORT_DATOS>
+</REPORT>
